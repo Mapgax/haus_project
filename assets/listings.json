@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-28T20:30:46.609932+00:00",
+  "generatedAt": "2026-11-29T07:50:18.184213+00:00",
   "source": "supabase",
   "references": {
     "ch": {
@@ -44,8 +44,8 @@
   },
   "priceStats": {
     "buy": {
-      "medianPpsqm": 7958,
-      "count": 16
+      "medianPpsqm": 8069,
+      "count": 15
     }
   },
   "listings": [
@@ -242,25 +242,25 @@
       "priceValuation": "teuer"
     },
     {
-      "id": "6091314f720d33e5e00af87a591b60dbc2ba4f8e6ac21182e6db2eab9759b7ac",
+      "id": "419de69c2730c61dce58aa7fd6d0e2afc0a502bf2f9a9d4b4ef36783873cceb8",
       "category": "buy",
       "region": "ch",
       "currency": "CHF",
       "source": "RealAdvisor Bottighofen",
-      "title": "Exklusive Eigentumswohnung mit traumhafter Bodenseesicht und privater Sauna",
+      "title": "ARCHITEKTONISCHE MEISTERWOHNUNG MIT BODENSEEBLICK",
       "propertyType": "Wohnung",
-      "address": "Wohnung kaufen - 8598 Bottighofen Preis auf",
+      "address": "Wohnung kaufen - 8598 Bottighofen",
       "locationLabel": "Bottighofen",
       "priceChf": 2090000.0,
       "priceLabel": "CHF 2'090'000",
       "areaSqm": 259.0,
       "rooms": 5.5,
-      "url": "https://realadvisor.ch/de/kaufen/wohnung/8598-bottighofen-6ZMD-DO3G",
+      "url": "https://realadvisor.ch/de/kaufen/wohnung/8598-bottighofen-8PM5-WZLZ",
       "lat": 47.6394,
       "lon": 9.2086,
       "distanceKm": 2.23,
       "geoPrecision": "locality",
-      "qualityNote": "Preis auf Anfrage im Quelltext",
+      "qualityNote": null,
       "pricePerSqm": 8069,
       "firstSeen": "2026-11-27T21:39:53.660829+00:00",
       "priceValuation": "mittel"
@@ -314,7 +314,7 @@
       "priceValuation": "guenstig"
     },
     {
-      "id": "9e8ece57e3c1c6008e74bab00084fc08bb310e2a3689f09e63ce4abd767a83fd",
+      "id": "9ac3106562afed8e03a95dd81499e393534b1e9683e575ca6ac96377f79b1deb",
       "category": "buy",
       "region": "ch",
       "currency": "CHF",
@@ -323,8 +323,8 @@
       "propertyType": "Wohnung",
       "address": "Rheinblickstrasse 2g, 8274 Tägerwilen Preis auf",
       "locationLabel": "Inseratskoordinaten",
-      "priceChf": 1280000.0,
-      "priceLabel": "CHF 1'280'000",
+      "priceChf": 1950000.0,
+      "priceLabel": "CHF 1'950'000",
       "areaSqm": 141.0,
       "rooms": 5.5,
       "url": "https://realadvisor.ch/de/kaufen/wohnung/2g-rheinblickstrasse-8274-tagerwilen-Y23R-NED6",
@@ -333,8 +333,8 @@
       "distanceKm": 3.13,
       "geoPrecision": "listing-geo",
       "qualityNote": "Preis auf Anfrage im Quelltext",
-      "pricePerSqm": 9078,
-      "firstSeen": "2026-11-28T20:30:15.991135+00:00",
+      "pricePerSqm": 13830,
+      "firstSeen": "2026-11-27T21:39:53.660829+00:00",
       "priceValuation": "teuer"
     },
     {
@@ -410,30 +410,6 @@
       "priceValuation": "mittel"
     },
     {
-      "id": "dba4ebebb4d231a78319d9fe27ec70d904365b0250abf922f52d8411e91938ac",
-      "category": "buy",
-      "region": "ch",
-      "currency": "CHF",
-      "source": "RealAdvisor Tägerwilen",
-      "title": "Attikawohnung der Superlative mit Seesicht in grenznaher Lage.",
-      "propertyType": "Wohnung",
-      "address": "Penthouse kaufen - 8274 Tägerwilen Preis auf",
-      "locationLabel": "Tägerwilen",
-      "priceChf": 1280000.0,
-      "priceLabel": "CHF 1'280'000",
-      "areaSqm": 256.0,
-      "rooms": 5.5,
-      "url": "https://realadvisor.ch/de/kaufen/wohnung/8274-tagerwilen-YB62-RXJ2",
-      "lat": 47.6564,
-      "lon": 9.1311,
-      "distanceKm": 3.88,
-      "geoPrecision": "locality",
-      "qualityNote": "Preis auf Anfrage im Quelltext",
-      "pricePerSqm": 5000,
-      "firstSeen": "2026-11-28T08:08:49.906431+00:00",
-      "priceValuation": "guenstig"
-    },
-    {
       "id": "e646b911915986915acc186c5695f8316737ad263110f2ff501df18052524c21",
       "category": "buy",
       "region": "ch",
@@ -458,27 +434,27 @@
       "priceValuation": "guenstig"
     },
     {
-      "id": "a25d8441d9780ed35374770e9af312150dbdf24651e2ee668e86a6bd6b2d7c00",
+      "id": "3860769b8b491c362b3116c908e197711be06b5fdc01814c662409eb099a8d2b",
       "category": "buy",
       "region": "ch",
       "currency": "CHF",
       "source": "Lebenswerk (neu)",
       "title": "Viel Platz. Wenig Aufwand. Familienwohnen im Wigärtli, Tägerwilen TG",
-      "propertyType": "Wohnung",
-      "address": "Wigärtli, Tägerwilen TG 8274 Tägerwilen, Maisonettewohnung zum",
+      "propertyType": "Haus",
+      "address": "Wigärtli, Tägerwilen TG 8274 Tägerwilen, Reihenmittelhaus zum",
       "locationLabel": "Tägerwilen",
       "priceChf": null,
       "priceLabel": "Auf Anfrage",
       "areaSqm": 172.0,
       "rooms": 5.5,
-      "url": "https://www.lebenswerk.immo/immobilien/wohnung-eigentumswohnung-maisonettewohnung-in-taegerwilen-kaufen-614/",
+      "url": "https://www.lebenswerk.immo/immobilien/haus-reihenmittelhaus-in-taegerwilen-kaufen-585-1/",
       "lat": 47.6564,
       "lon": 9.1311,
       "distanceKm": 3.88,
       "geoPrecision": "locality",
       "qualityNote": "Preis auf Anfrage oder nicht sauber extrahiert",
       "pricePerSqm": null,
-      "firstSeen": "2026-10-28T18:46:02.630551+00:00",
+      "firstSeen": "2026-11-05T12:43:24.784181+00:00",
       "priceValuation": null
     },
     {
@@ -542,7 +518,7 @@
       "priceValuation": null
     },
     {
-      "id": "e37f1831b3ef26cbcf6e6bab1ea9ac3825b0f37a1daf238c1c08fce1cd8d4130",
+      "id": "1f511b1abf574947f19e8ce7490f0660eb13299227e0e0ee80d0ab46e26e449d",
       "category": "rent",
       "region": "ch",
       "currency": "CHF",
@@ -551,8 +527,8 @@
       "propertyType": "Wohnung",
       "address": "Wohnung mieten - 8598 Bottighofen Preis auf",
       "locationLabel": "Bottighofen",
-      "priceChf": 1400.0,
-      "priceLabel": "CHF 1'400",
+      "priceChf": 2600.0,
+      "priceLabel": "CHF 2'600",
       "areaSqm": 259.0,
       "rooms": 5.5,
       "url": "https://realadvisor.ch/de/mieten/wohnung/8598-bottighofen-VBG4-O6JW",
@@ -561,8 +537,8 @@
       "distanceKm": 2.23,
       "geoPrecision": "locality",
       "qualityNote": "Preis auf Anfrage im Quelltext",
-      "pricePerSqm": 5,
-      "firstSeen": "2026-11-28T20:30:15.991135+00:00",
+      "pricePerSqm": 10,
+      "firstSeen": "2026-11-29T07:49:53.071368+00:00",
       "priceValuation": null
     },
     {
