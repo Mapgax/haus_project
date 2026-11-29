@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-29T07:50:18.184213+00:00",
+  "generatedAt": "2026-11-29T20:54:44.286694+00:00",
   "source": "supabase",
   "references": {
     "ch": {
@@ -44,8 +44,8 @@
   },
   "priceStats": {
     "buy": {
-      "medianPpsqm": 8069,
-      "count": 15
+      "medianPpsqm": 7958,
+      "count": 16
     }
   },
   "listings": [
@@ -242,7 +242,7 @@
       "priceValuation": "teuer"
     },
     {
-      "id": "419de69c2730c61dce58aa7fd6d0e2afc0a502bf2f9a9d4b4ef36783873cceb8",
+      "id": "97fd2d3b59ef7352c803c794c525c69885556ad21aca628a2e5ba7a055c2e260",
       "category": "buy",
       "region": "ch",
       "currency": "CHF",
@@ -255,7 +255,7 @@
       "priceLabel": "CHF 2'090'000",
       "areaSqm": 259.0,
       "rooms": 5.5,
-      "url": "https://realadvisor.ch/de/kaufen/wohnung/8598-bottighofen-8PM5-WZLZ",
+      "url": "https://realadvisor.ch/de/kaufen/wohnung/8598-bottighofen-JDXL-E5XR",
       "lat": 47.6394,
       "lon": 9.2086,
       "distanceKm": 2.23,
@@ -410,6 +410,30 @@
       "priceValuation": "mittel"
     },
     {
+      "id": "643248196526bfb62bc4958401f4b259879b0452cba5b21d17fd21fa97d70b5c",
+      "category": "buy",
+      "region": "ch",
+      "currency": "CHF",
+      "source": "RealAdvisor Tägerwilen",
+      "title": "Attikawohnung der Superlative mit Seesicht in grenznaher Lage.",
+      "propertyType": "Wohnung",
+      "address": "Penthouse kaufen - 8274 Tägerwilen Preis auf",
+      "locationLabel": "Tägerwilen",
+      "priceChf": 1950000.0,
+      "priceLabel": "CHF 1'950'000",
+      "areaSqm": 256.0,
+      "rooms": 5.5,
+      "url": "https://realadvisor.ch/de/kaufen/wohnung/8274-tagerwilen-YB62-RXJ2",
+      "lat": 47.6564,
+      "lon": 9.1311,
+      "distanceKm": 3.88,
+      "geoPrecision": "locality",
+      "qualityNote": "Preis auf Anfrage im Quelltext",
+      "pricePerSqm": 7617,
+      "firstSeen": "2026-11-27T21:39:53.660829+00:00",
+      "priceValuation": "mittel"
+    },
+    {
       "id": "e646b911915986915acc186c5695f8316737ad263110f2ff501df18052524c21",
       "category": "buy",
       "region": "ch",
@@ -518,7 +542,7 @@
       "priceValuation": null
     },
     {
-      "id": "1f511b1abf574947f19e8ce7490f0660eb13299227e0e0ee80d0ab46e26e449d",
+      "id": "d073240424f64abfa465f6eee2bd3a5dce182a1e15d4fffceaac2a786bae6d7a",
       "category": "rent",
       "region": "ch",
       "currency": "CHF",
@@ -527,8 +551,8 @@
       "propertyType": "Wohnung",
       "address": "Wohnung mieten - 8598 Bottighofen Preis auf",
       "locationLabel": "Bottighofen",
-      "priceChf": 2600.0,
-      "priceLabel": "CHF 2'600",
+      "priceChf": 1824.0,
+      "priceLabel": "CHF 1'824",
       "areaSqm": 259.0,
       "rooms": 5.5,
       "url": "https://realadvisor.ch/de/mieten/wohnung/8598-bottighofen-VBG4-O6JW",
@@ -537,8 +561,8 @@
       "distanceKm": 2.23,
       "geoPrecision": "locality",
       "qualityNote": "Preis auf Anfrage im Quelltext",
-      "pricePerSqm": 10,
-      "firstSeen": "2026-11-29T07:49:53.071368+00:00",
+      "pricePerSqm": 7,
+      "firstSeen": "2026-11-29T20:54:21.719104+00:00",
       "priceValuation": null
     },
     {
