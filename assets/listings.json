@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-02T03:14:42.765720+00:00",
+  "generatedAt": "2026-12-03T07:58:08.555971+00:00",
   "source": "supabase",
   "references": {
     "ch": {
@@ -44,11 +44,59 @@
   },
   "priceStats": {
     "buy": {
-      "medianPpsqm": 8069,
-      "count": 11
+      "medianPpsqm": 7958,
+      "count": 14
     }
   },
   "listings": [
+    {
+      "id": "23e426a6283d5ac622db47b1a65be9f0f056821f143eafa7f036c0429f9a0b8e",
+      "category": "buy",
+      "region": "ch",
+      "currency": "CHF",
+      "source": "RealAdvisor",
+      "title": "Mehrfamilienhaus mit 3 Einheiten und grossem Garten in Kreuzlingen",
+      "propertyType": "Haus",
+      "address": "Mehrfamilienhaus kaufen - 8280 Kreuzlingen Preis auf",
+      "locationLabel": "Kreuzlingen",
+      "priceChf": 840000.0,
+      "priceLabel": "CHF 840'000",
+      "areaSqm": 170.0,
+      "rooms": 7.0,
+      "url": "https://realadvisor.ch/de/kaufen/gebaude/8280-kreuzlingen-ZZ74-RJ2O",
+      "lat": 47.6458,
+      "lon": 9.1804,
+      "distanceKm": 0.0,
+      "geoPrecision": "locality",
+      "qualityNote": "Preis auf Anfrage im Quelltext",
+      "pricePerSqm": 4941,
+      "firstSeen": "2026-11-27T21:39:53.660829+00:00",
+      "priceValuation": "guenstig"
+    },
+    {
+      "id": "738135b09b9dc8baec94055da5ffab1f90ca8721fbe13952822b3afeca7e969b",
+      "category": "buy",
+      "region": "ch",
+      "currency": "CHF",
+      "source": "RealAdvisor",
+      "title": "Luxus-Villen im Angebot",
+      "propertyType": "Haus",
+      "address": "Villa kaufen - 8280 Kreuzlingen Preis auf",
+      "locationLabel": "Kreuzlingen",
+      "priceChf": 840000.0,
+      "priceLabel": "CHF 840'000",
+      "areaSqm": 229.0,
+      "rooms": 10.0,
+      "url": "https://realadvisor.ch/de/kaufen/haus/8280-kreuzlingen-YJDA-RGX4",
+      "lat": 47.6458,
+      "lon": 9.1804,
+      "distanceKm": 0.0,
+      "geoPrecision": "locality",
+      "qualityNote": "Preis auf Anfrage im Quelltext",
+      "pricePerSqm": 3668,
+      "firstSeen": "2026-11-27T21:39:53.660829+00:00",
+      "priceValuation": "guenstig"
+    },
     {
       "id": "8e0212a33fcb878e14c267ed8538f567a81b81f03c7ff736d2807dc6921b6bea",
       "category": "buy",
@@ -74,30 +122,6 @@
       "priceValuation": "mittel"
     },
     {
-      "id": "d30f38d2ba96613ce3a511d9297ac8f5d78015f571db5ca5989ac159f5c66fac",
-      "category": "buy",
-      "region": "ch",
-      "currency": "CHF",
-      "source": "RealAdvisor",
-      "title": "Mehrfamilienhaus mit 3 Einheiten und grossem Garten in Kreuzlingen",
-      "propertyType": "Haus",
-      "address": "Mehrfamilienhaus kaufen - 8280 Kreuzlingen Preis auf",
-      "locationLabel": "Kreuzlingen",
-      "priceChf": null,
-      "priceLabel": "Auf Anfrage",
-      "areaSqm": 170.0,
-      "rooms": 7.0,
-      "url": "https://realadvisor.ch/de/kaufen/gebaude/8280-kreuzlingen-ZZ74-RJ2O",
-      "lat": 47.6458,
-      "lon": 9.1804,
-      "distanceKm": 0.0,
-      "geoPrecision": "locality",
-      "qualityNote": "Preis auf Anfrage oder nicht sauber extrahiert",
-      "pricePerSqm": null,
-      "firstSeen": "2026-11-30T08:50:27.580968+00:00",
-      "priceValuation": null
-    },
-    {
       "id": "e53274c9b9f6cb16dd2ed8947ad58433d5d090b8eebf26bda8f37fe874d6d7f3",
       "category": "buy",
       "region": "ch",
@@ -119,30 +143,6 @@
       "qualityNote": "Preis auf Anfrage oder nicht sauber extrahiert",
       "pricePerSqm": null,
       "firstSeen": "2026-07-05T13:26:52.945951+00:00",
-      "priceValuation": null
-    },
-    {
-      "id": "8ca984d51cb8dd8ed2af9e15b04bd87738ffab8131a4c5e32f1c6c2115c71e35",
-      "category": "buy",
-      "region": "ch",
-      "currency": "CHF",
-      "source": "RealAdvisor",
-      "title": "Luxus-Villen im Angebot",
-      "propertyType": "Haus",
-      "address": "Villa kaufen - 8280 Kreuzlingen Preis auf",
-      "locationLabel": "Kreuzlingen",
-      "priceChf": null,
-      "priceLabel": "Auf Anfrage",
-      "areaSqm": 229.0,
-      "rooms": 10.0,
-      "url": "https://realadvisor.ch/de/kaufen/haus/8280-kreuzlingen-YJDA-RGX4",
-      "lat": 47.6458,
-      "lon": 9.1804,
-      "distanceKm": 0.0,
-      "geoPrecision": "locality",
-      "qualityNote": "Preis auf Anfrage oder nicht sauber extrahiert",
-      "pricePerSqm": null,
-      "firstSeen": "2026-11-30T08:50:27.580968+00:00",
       "priceValuation": null
     },
     {
@@ -242,31 +242,7 @@
       "priceValuation": "teuer"
     },
     {
-      "id": "419de69c2730c61dce58aa7fd6d0e2afc0a502bf2f9a9d4b4ef36783873cceb8",
-      "category": "buy",
-      "region": "ch",
-      "currency": "CHF",
-      "source": "RealAdvisor Bottighofen",
-      "title": "ARCHITEKTONISCHE MEISTERWOHNUNG MIT BODENSEEBLICK",
-      "propertyType": "Wohnung",
-      "address": "Wohnung kaufen - 8598 Bottighofen",
-      "locationLabel": "Bottighofen",
-      "priceChf": 2090000.0,
-      "priceLabel": "CHF 2'090'000",
-      "areaSqm": 259.0,
-      "rooms": 5.5,
-      "url": "https://realadvisor.ch/de/kaufen/wohnung/8598-bottighofen-8PM5-WZLZ",
-      "lat": 47.6394,
-      "lon": 9.2086,
-      "distanceKm": 2.23,
-      "geoPrecision": "locality",
-      "qualityNote": null,
-      "pricePerSqm": 8069,
-      "firstSeen": "2026-11-27T21:39:53.660829+00:00",
-      "priceValuation": "mittel"
-    },
-    {
-      "id": "9772819c7bb5b6268059356c826b5ccb7b983eb953f93178a20af4eecad489da",
+      "id": "6091314f720d33e5e00af87a591b60dbc2ba4f8e6ac21182e6db2eab9759b7ac",
       "category": "buy",
       "region": "ch",
       "currency": "CHF",
@@ -275,8 +251,8 @@
       "propertyType": "Wohnung",
       "address": "Wohnung kaufen - 8598 Bottighofen Preis auf",
       "locationLabel": "Bottighofen",
-      "priceChf": null,
-      "priceLabel": "Auf Anfrage",
+      "priceChf": 2090000.0,
+      "priceLabel": "CHF 2'090'000",
       "areaSqm": 259.0,
       "rooms": 5.5,
       "url": "https://realadvisor.ch/de/kaufen/wohnung/8598-bottighofen-6ZMD-DO3G",
@@ -284,10 +260,10 @@
       "lon": 9.2086,
       "distanceKm": 2.23,
       "geoPrecision": "locality",
-      "qualityNote": "Preis auf Anfrage oder nicht sauber extrahiert",
-      "pricePerSqm": null,
-      "firstSeen": "2026-11-30T08:50:27.580968+00:00",
-      "priceValuation": null
+      "qualityNote": "Preis auf Anfrage im Quelltext",
+      "pricePerSqm": 8069,
+      "firstSeen": "2026-11-27T21:39:53.660829+00:00",
+      "priceValuation": "mittel"
     },
     {
       "id": "c734b036a6c22bbd6dcca35c4ce1138bcffc9d02b5e0364b935cd4de16493d46",
@@ -338,7 +314,7 @@
       "priceValuation": "guenstig"
     },
     {
-      "id": "56ab161b978455365191cb7c086aa64541ceaf459ac00fe40c3d1159569397e4",
+      "id": "ceed8bd2d16ef496f272613698197a898c01d3a3e71d15ded5b11f257990b7ff",
       "category": "buy",
       "region": "ch",
       "currency": "CHF",
@@ -347,8 +323,8 @@
       "propertyType": "Wohnung",
       "address": "Rheinblickstrasse 2g, 8274 Tägerwilen Preis auf",
       "locationLabel": "Inseratskoordinaten",
-      "priceChf": null,
-      "priceLabel": "Auf Anfrage",
+      "priceChf": 1950000.0,
+      "priceLabel": "CHF 1'950'000",
       "areaSqm": 141.0,
       "rooms": 5.5,
       "url": "https://realadvisor.ch/de/kaufen/wohnung/2g-rheinblickstrasse-8274-tagerwilen-YNA9-M5J9",
@@ -356,10 +332,10 @@
       "lon": 9.1406478,
       "distanceKm": 3.12,
       "geoPrecision": "listing-geo",
-      "qualityNote": "Preis auf Anfrage oder nicht sauber extrahiert",
-      "pricePerSqm": null,
-      "firstSeen": "2026-12-02T03:14:17.531041+00:00",
-      "priceValuation": null
+      "qualityNote": "Preis auf Anfrage im Quelltext",
+      "pricePerSqm": 13830,
+      "firstSeen": "2026-12-03T07:57:47.116096+00:00",
+      "priceValuation": "teuer"
     },
     {
       "id": "af225436036fbc103186a5234022e3aceab8315c6615e7f958912c59c64503ae",
@@ -464,7 +440,7 @@
       "priceValuation": null
     },
     {
-      "id": "34baf39f2dad0313149f90d81389c5d7b9c3377c0eb4970edb2398a5e19e29ea",
+      "id": "825fd4ecd368442cd498f36039f35e7396c0c7ee73b96ff44eaff5387c27f153",
       "category": "rent",
       "region": "ch",
       "currency": "CHF",
@@ -473,8 +449,8 @@
       "propertyType": "Wohnung",
       "address": "Wohnung mieten - 8598 Bottighofen Preis auf",
       "locationLabel": "Bottighofen",
-      "priceChf": null,
-      "priceLabel": "Auf Anfrage",
+      "priceChf": 1370.0,
+      "priceLabel": "CHF 1'370",
       "areaSqm": 259.0,
       "rooms": 5.5,
       "url": "https://realadvisor.ch/de/mieten/wohnung/8598-bottighofen-VBG4-O6JW",
@@ -482,9 +458,9 @@
       "lon": 9.2086,
       "distanceKm": 2.23,
       "geoPrecision": "locality",
-      "qualityNote": "Preis auf Anfrage oder nicht sauber extrahiert",
-      "pricePerSqm": null,
-      "firstSeen": "2026-11-30T08:50:27.580968+00:00",
+      "qualityNote": "Preis auf Anfrage im Quelltext",
+      "pricePerSqm": 5,
+      "firstSeen": "2026-12-03T07:57:47.116096+00:00",
       "priceValuation": null
     },
     {
