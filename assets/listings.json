@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-05T08:11:26.151481+00:00",
+  "generatedAt": "2026-12-05T20:53:01.338427+00:00",
   "source": "supabase",
   "references": {
     "ch": {
@@ -44,8 +44,8 @@
   },
   "priceStats": {
     "buy": {
-      "medianPpsqm": 8069,
-      "count": 13
+      "medianPpsqm": 7958,
+      "count": 14
     }
   },
   "listings": [
@@ -242,27 +242,27 @@
       "priceValuation": "teuer"
     },
     {
-      "id": "419de69c2730c61dce58aa7fd6d0e2afc0a502bf2f9a9d4b4ef36783873cceb8",
+      "id": "039f2aef5bd12bef28801e29ba24dc137636a92e052ae1b3881aa774007f1e37",
       "category": "buy",
       "region": "ch",
       "currency": "CHF",
       "source": "RealAdvisor Bottighofen",
-      "title": "ARCHITEKTONISCHE MEISTERWOHNUNG MIT BODENSEEBLICK",
+      "title": "Exklusive Eigentumswohnung mit traumhafter Bodenseesicht und privater Sauna",
       "propertyType": "Wohnung",
-      "address": "Wohnung kaufen - 8598 Bottighofen",
+      "address": "Wohnung kaufen - 8598 Bottighofen Preis auf",
       "locationLabel": "Bottighofen",
       "priceChf": 2090000.0,
       "priceLabel": "CHF 2'090'000",
       "areaSqm": 259.0,
       "rooms": 5.5,
-      "url": "https://realadvisor.ch/de/kaufen/wohnung/8598-bottighofen-8PM5-WZLZ",
+      "url": "https://realadvisor.ch/de/kaufen/wohnung/8598-bottighofen-DNXB-9E5J",
       "lat": 47.6394,
       "lon": 9.2086,
       "distanceKm": 2.23,
       "geoPrecision": "locality",
-      "qualityNote": null,
+      "qualityNote": "Preis auf Anfrage im Quelltext",
       "pricePerSqm": 8069,
-      "firstSeen": "2026-11-27T21:39:53.660829+00:00",
+      "firstSeen": "2026-12-05T20:52:39.659879+00:00",
       "priceValuation": "mittel"
     },
     {
@@ -288,6 +288,30 @@
       "pricePerSqm": 8214,
       "firstSeen": "2026-12-02T03:14:17.531041+00:00",
       "priceValuation": "mittel"
+    },
+    {
+      "id": "941075dbb59fc75beaf498cdb51c97234e154f8c67bf7f1418e864649033b883",
+      "category": "buy",
+      "region": "ch",
+      "currency": "CHF",
+      "source": "RealAdvisor Bottighofen",
+      "title": "Wohnidylle Bottighofen",
+      "propertyType": "Haus",
+      "address": "Gottfried Kellerstrasse 12, 8598 Bottighofen Preis auf",
+      "locationLabel": "Inseratskoordinaten",
+      "priceChf": 840000.0,
+      "priceLabel": "CHF 840'000",
+      "areaSqm": 267.0,
+      "rooms": 7.5,
+      "url": "https://realadvisor.ch/de/kaufen/haus/12-gottfried-kellerstrasse-8598-bottighofen-KGWB-XAOQ",
+      "lat": 47.6343512,
+      "lon": 9.207534,
+      "distanceKm": 2.4,
+      "geoPrecision": "listing-geo",
+      "qualityNote": "Preis auf Anfrage im Quelltext",
+      "pricePerSqm": 3146,
+      "firstSeen": "2026-12-05T20:52:39.659879+00:00",
+      "priceValuation": "guenstig"
     },
     {
       "id": "ceed8bd2d16ef496f272613698197a898c01d3a3e71d15ded5b11f257990b7ff",
@@ -386,7 +410,7 @@
       "priceValuation": "guenstig"
     },
     {
-      "id": "d10c7e9b94c72c00330c5272de1d382222d62d828dbeab2ea613ff7d0f87dec6",
+      "id": "2789975b984e2020da588aceb4e579edc2064342d23da312ab8949bae4a437a2",
       "category": "buy",
       "region": "nl",
       "currency": "EUR",
@@ -399,44 +423,20 @@
       "priceLabel": "€ 695.000",
       "areaSqm": 127.0,
       "rooms": 5.0,
-      "url": "https://geurtsmakelaars.nl/woning/rijnsburg-karel-de-grotelaan-2/",
+      "url": "https://geurtsmakelaars.nl/woning/rijnsburg-karel-de-grotelaan-2-2/",
       "lat": 52.19249851,
       "lon": 4.45146542,
       "distanceKm": 0.83,
       "geoPrecision": "pdok-adres",
       "qualityNote": null,
       "pricePerSqm": 5472,
-      "firstSeen": "2026-12-04T08:16:12.937436+00:00",
+      "firstSeen": "2026-12-05T20:52:39.659879+00:00",
       "waterfront": "karel de grotelaan",
       "preferredStreet": true,
       "bouwjaar": 2025,
       "conditionPlus": [],
       "conditionMinus": [],
       "nlScore": 4,
-      "priceValuation": null
-    },
-    {
-      "id": "b92792deeab3bbaf7b94ed29e004d0cfb8a3a7d442e6f120595f7e4e8a94ff92",
-      "category": "rent",
-      "region": "ch",
-      "currency": "CHF",
-      "source": "RealAdvisor Bottighofen",
-      "title": "Exklusive! mit traumhafter Bodenseesicht und privater Sauna",
-      "propertyType": "Wohnung",
-      "address": "Wohnung mieten - 8598 Bottighofen Preis auf",
-      "locationLabel": "Bottighofen",
-      "priceChf": 1575.0,
-      "priceLabel": "CHF 1'575",
-      "areaSqm": 225.0,
-      "rooms": 5.5,
-      "url": "https://realadvisor.ch/de/mieten/wohnung/8598-bottighofen-85VA-W4BA",
-      "lat": 47.6394,
-      "lon": 9.2086,
-      "distanceKm": 2.23,
-      "geoPrecision": "locality",
-      "qualityNote": "Preis auf Anfrage im Quelltext",
-      "pricePerSqm": 7,
-      "firstSeen": "2026-12-05T08:11:12.353081+00:00",
       "priceValuation": null
     },
     {
