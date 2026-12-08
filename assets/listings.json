@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-08T02:28:50.714992+00:00",
+  "generatedAt": "2026-12-08T18:56:32.246761+00:00",
   "source": "supabase",
   "references": {
     "ch": {
@@ -44,8 +44,8 @@
   },
   "priceStats": {
     "buy": {
-      "medianPpsqm": 8274,
-      "count": 10
+      "medianPpsqm": 8214,
+      "count": 11
     }
   },
   "listings": [
@@ -72,30 +72,6 @@
       "pricePerSqm": 8333,
       "firstSeen": "2026-11-27T21:39:53.660829+00:00",
       "priceValuation": "mittel"
-    },
-    {
-      "id": "aa1d1acc65225c7d5b1e31a7aab2b67fdbbe66f7db6bd5f6a14b57230bf68f85",
-      "category": "buy",
-      "region": "ch",
-      "currency": "CHF",
-      "source": "RealAdvisor",
-      "title": "Mehrfamilienhaus mit 3 Einheiten und grossem Garten in Kreuzlingen",
-      "propertyType": "Haus",
-      "address": "Mehrfamilienhaus kaufen - 8280 Kreuzlingen Preis auf",
-      "locationLabel": "Kreuzlingen",
-      "priceChf": null,
-      "priceLabel": "Auf Anfrage",
-      "areaSqm": 170.0,
-      "rooms": 7.0,
-      "url": "https://realadvisor.ch/de/kaufen/gebaude/8280-kreuzlingen-ZZ74-RJ2O",
-      "lat": 47.6458,
-      "lon": 9.1804,
-      "distanceKm": 0.0,
-      "geoPrecision": "locality",
-      "qualityNote": "Preis auf Anfrage oder nicht sauber extrahiert",
-      "pricePerSqm": null,
-      "firstSeen": "2026-12-07T08:44:24.646790+00:00",
-      "priceValuation": null
     },
     {
       "id": "e53274c9b9f6cb16dd2ed8947ad58433d5d090b8eebf26bda8f37fe874d6d7f3",
@@ -143,6 +119,30 @@
       "qualityNote": "Preis auf Anfrage oder nicht sauber extrahiert",
       "pricePerSqm": null,
       "firstSeen": "2026-12-08T02:28:24.283416+00:00",
+      "priceValuation": null
+    },
+    {
+      "id": "aa1d1acc65225c7d5b1e31a7aab2b67fdbbe66f7db6bd5f6a14b57230bf68f85",
+      "category": "buy",
+      "region": "ch",
+      "currency": "CHF",
+      "source": "RealAdvisor",
+      "title": "Mehrfamilienhaus mit 3 Einheiten und grossem Garten in Kreuzlingen",
+      "propertyType": "Haus",
+      "address": "Mehrfamilienhaus kaufen - 8280 Kreuzlingen Preis auf",
+      "locationLabel": "Kreuzlingen",
+      "priceChf": null,
+      "priceLabel": "Auf Anfrage",
+      "areaSqm": 170.0,
+      "rooms": 7.0,
+      "url": "https://realadvisor.ch/de/kaufen/gebaude/8280-kreuzlingen-ZZ74-RJ2O",
+      "lat": 47.6458,
+      "lon": 9.1804,
+      "distanceKm": 0.0,
+      "geoPrecision": "locality",
+      "qualityNote": "Preis auf Anfrage oder nicht sauber extrahiert",
+      "pricePerSqm": null,
+      "firstSeen": "2026-12-07T08:44:24.646790+00:00",
       "priceValuation": null
     },
     {
@@ -218,30 +218,6 @@
       "priceValuation": "guenstig"
     },
     {
-      "id": "82a65619f0d99dcec87fef49052ce508320b9e2af4c83be469477365b8a17509",
-      "category": "buy",
-      "region": "ch",
-      "currency": "CHF",
-      "source": "RealAdvisor Bottighofen",
-      "title": "Viel Raum für Familienleben in begehrter Wohnlage nahe dem See.",
-      "propertyType": "Haus",
-      "address": "Einfamilienhaus kaufen - 8598 Bottighofen",
-      "locationLabel": "Bottighofen",
-      "priceChf": 1890000.0,
-      "priceLabel": "CHF 1'890'000",
-      "areaSqm": 195.0,
-      "rooms": 6.5,
-      "url": "https://realadvisor.ch/de/kaufen/haus/8598-bottighofen-YBG4-PNLM",
-      "lat": 47.6394,
-      "lon": 9.2086,
-      "distanceKm": 2.23,
-      "geoPrecision": "locality",
-      "qualityNote": "Preis auf Anfrage im Quelltext",
-      "pricePerSqm": 9692,
-      "firstSeen": "2026-11-28T08:08:49.906431+00:00",
-      "priceValuation": "teuer"
-    },
-    {
       "id": "d92402c2ac06076879299ab7efeca598f6e747c113c2565a093681077fad01c5",
       "category": "buy",
       "region": "ch",
@@ -264,6 +240,30 @@
       "pricePerSqm": 7269,
       "firstSeen": "2026-12-08T02:28:24.283416+00:00",
       "priceValuation": "guenstig"
+    },
+    {
+      "id": "82a65619f0d99dcec87fef49052ce508320b9e2af4c83be469477365b8a17509",
+      "category": "buy",
+      "region": "ch",
+      "currency": "CHF",
+      "source": "RealAdvisor Bottighofen",
+      "title": "Viel Raum für Familienleben in begehrter Wohnlage nahe dem See.",
+      "propertyType": "Haus",
+      "address": "Einfamilienhaus kaufen - 8598 Bottighofen",
+      "locationLabel": "Bottighofen",
+      "priceChf": 1890000.0,
+      "priceLabel": "CHF 1'890'000",
+      "areaSqm": 195.0,
+      "rooms": 6.5,
+      "url": "https://realadvisor.ch/de/kaufen/haus/8598-bottighofen-YBG4-PNLM",
+      "lat": 47.6394,
+      "lon": 9.2086,
+      "distanceKm": 2.23,
+      "geoPrecision": "locality",
+      "qualityNote": "Preis auf Anfrage im Quelltext",
+      "pricePerSqm": 9692,
+      "firstSeen": "2026-11-28T08:08:49.906431+00:00",
+      "priceValuation": "teuer"
     },
     {
       "id": "419de69c2730c61dce58aa7fd6d0e2afc0a502bf2f9a9d4b4ef36783873cceb8",
@@ -386,6 +386,30 @@
       "priceValuation": "teuer"
     },
     {
+      "id": "d78b03588eafb7c55699715022e8e70217979cbc86e049193e0a2173ff59a664",
+      "category": "buy",
+      "region": "ch",
+      "currency": "CHF",
+      "source": "RealAdvisor Tägerwilen",
+      "title": "Attikawohnung der Superlative mit Seesicht in grenznaher Lage.",
+      "propertyType": "Wohnung",
+      "address": "Penthouse kaufen - 8274 Tägerwilen Preis auf",
+      "locationLabel": "Tägerwilen",
+      "priceChf": 1685000.0,
+      "priceLabel": "CHF 1'685'000",
+      "areaSqm": 256.0,
+      "rooms": 5.5,
+      "url": "https://realadvisor.ch/de/kaufen/wohnung/8274-tagerwilen-8PM2-3DAX",
+      "lat": 47.6564,
+      "lon": 9.1311,
+      "distanceKm": 3.88,
+      "geoPrecision": "locality",
+      "qualityNote": "Preis auf Anfrage im Quelltext",
+      "pricePerSqm": 6582,
+      "firstSeen": "2026-12-08T18:56:03.935802+00:00",
+      "priceValuation": "guenstig"
+    },
+    {
       "id": "e646b911915986915acc186c5695f8316737ad263110f2ff501df18052524c21",
       "category": "buy",
       "region": "ch",
@@ -410,7 +434,7 @@
       "priceValuation": "guenstig"
     },
     {
-      "id": "2789975b984e2020da588aceb4e579edc2064342d23da312ab8949bae4a437a2",
+      "id": "d10c7e9b94c72c00330c5272de1d382222d62d828dbeab2ea613ff7d0f87dec6",
       "category": "buy",
       "region": "nl",
       "currency": "EUR",
@@ -423,14 +447,14 @@
       "priceLabel": "€ 695.000",
       "areaSqm": 127.0,
       "rooms": 5.0,
-      "url": "https://geurtsmakelaars.nl/woning/rijnsburg-karel-de-grotelaan-2-2/",
+      "url": "https://geurtsmakelaars.nl/woning/rijnsburg-karel-de-grotelaan-2/",
       "lat": 52.19249851,
       "lon": 4.45146542,
       "distanceKm": 0.83,
       "geoPrecision": "pdok-adres",
       "qualityNote": null,
       "pricePerSqm": 5472,
-      "firstSeen": "2026-12-05T20:52:39.659879+00:00",
+      "firstSeen": "2026-12-04T08:16:12.937436+00:00",
       "waterfront": "karel de grotelaan",
       "preferredStreet": true,
       "bouwjaar": 2025,
@@ -461,6 +485,30 @@
       "qualityNote": null,
       "pricePerSqm": 22,
       "firstSeen": "2026-11-27T21:39:53.660829+00:00",
+      "priceValuation": null
+    },
+    {
+      "id": "4c37206b99c49513434511565fda9209b90f16cb9048c8272ff292bf4e2fbe7a",
+      "category": "rent",
+      "region": "ch",
+      "currency": "CHF",
+      "source": "RealAdvisor Tägerwilen",
+      "title": "5.5 Zimmer Neubauwohnung",
+      "propertyType": "Wohnung",
+      "address": "Rickstrasse 1a, 8274 Tägerwilen",
+      "locationLabel": "Inseratskoordinaten",
+      "priceChf": 3150.0,
+      "priceLabel": "CHF 3'150",
+      "areaSqm": 160.3,
+      "rooms": 5.5,
+      "url": "https://realadvisor.ch/de/mieten/wohnung/1a-rickstrasse-8274-tagerwilen-7Z64-64ZE",
+      "lat": 47.655759480622,
+      "lon": 9.132598577595,
+      "distanceKm": 3.75,
+      "geoPrecision": "listing-geo",
+      "qualityNote": null,
+      "pricePerSqm": 20,
+      "firstSeen": "2026-12-08T18:56:03.935802+00:00",
       "priceValuation": null
     }
   ]
