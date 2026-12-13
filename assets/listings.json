@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-12T09:57:50.524682+00:00",
+  "generatedAt": "2026-12-13T04:48:40.301624+00:00",
   "source": "supabase",
   "references": {
     "ch": {
@@ -44,8 +44,8 @@
   },
   "priceStats": {
     "buy": {
-      "medianPpsqm": 8333,
-      "count": 11
+      "medianPpsqm": 8405,
+      "count": 12
     }
   },
   "listings": [
@@ -95,7 +95,7 @@
       "qualityNote": "Preis auf Anfrage im Quelltext",
       "pricePerSqm": 9205,
       "firstSeen": "2026-12-10T03:28:17.365937+00:00",
-      "priceValuation": "teuer"
+      "priceValuation": "mittel"
     },
     {
       "id": "e53274c9b9f6cb16dd2ed8947ad58433d5d090b8eebf26bda8f37fe874d6d7f3",
@@ -192,6 +192,30 @@
       "pricePerSqm": 11250,
       "firstSeen": "2026-12-08T02:28:24.283416+00:00",
       "priceValuation": "teuer"
+    },
+    {
+      "id": "0a700e28535ead168e6ae21d2062e8f5814ae8328f3e5e2b4667cf590fa74738",
+      "category": "buy",
+      "region": "ch",
+      "currency": "CHF",
+      "source": "RealAdvisor",
+      "title": "Hochwertig sanierte 5.5-Zimmer-Gartenwohnung an attraktiver Wohnlage",
+      "propertyType": "Wohnung",
+      "address": "Schäflerweg 3, 8280 Kreuzlingen",
+      "locationLabel": "Inseratskoordinaten",
+      "priceChf": 1030000.0,
+      "priceLabel": "CHF 1'030'000",
+      "areaSqm": 121.5,
+      "rooms": 5.5,
+      "url": "https://realadvisor.ch/de/kaufen/wohnung/3-schaflerweg-8280-kreuzlingen-A7GZ-R95M",
+      "lat": 47.64,
+      "lon": 9.19,
+      "distanceKm": 0.97,
+      "geoPrecision": "listing-geo",
+      "qualityNote": null,
+      "pricePerSqm": 8477,
+      "firstSeen": "2026-12-13T04:48:23.739629+00:00",
+      "priceValuation": "mittel"
     },
     {
       "id": "cebee69ed6dad85267cab538eea98be6ecb76d03fb36e0434195d00264991b27",
@@ -446,30 +470,6 @@
       ],
       "conditionMinus": [],
       "nlScore": 4,
-      "priceValuation": null
-    },
-    {
-      "id": "f5e5482a665ca44e8e77dcdbc0008e8dbe55bbb0d77153053151ce23e08756ce",
-      "category": "rent",
-      "region": "ch",
-      "currency": "CHF",
-      "source": "RealAdvisor Tägerwilen",
-      "title": "Ihr neues Zuhause für die ganze Familie 6 ½ Zimmerhaus in Tägerwilen",
-      "propertyType": "Haus",
-      "address": "Unterdorfstrasse 17, 8274 Tägerwilen",
-      "locationLabel": "Inseratskoordinaten",
-      "priceChf": 3530.0,
-      "priceLabel": "CHF 3'530",
-      "areaSqm": 160.0,
-      "rooms": 6.5,
-      "url": "https://realadvisor.ch/de/mieten/haus/17-unterdorfstrasse-8274-tagerwilen-KGWB-A526",
-      "lat": 47.6567652,
-      "lon": 9.1361162,
-      "distanceKm": 3.53,
-      "geoPrecision": "listing-geo",
-      "qualityNote": null,
-      "pricePerSqm": 22,
-      "firstSeen": "2026-11-27T21:39:53.660829+00:00",
       "priceValuation": null
     },
     {
