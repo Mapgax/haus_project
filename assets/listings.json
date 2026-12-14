@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-13T22:02:43.477041+00:00",
+  "generatedAt": "2026-12-14T14:38:50.183035+00:00",
   "source": "supabase",
   "references": {
     "ch": {
@@ -44,8 +44,8 @@
   },
   "priceStats": {
     "buy": {
-      "medianPpsqm": 8405,
-      "count": 12
+      "medianPpsqm": 8333,
+      "count": 11
     }
   },
   "listings": [
@@ -74,7 +74,7 @@
       "priceValuation": "mittel"
     },
     {
-      "id": "c4fbf38e83306f48b93634d2b91099656103ee86cf4a9c24ce35ceac19290374",
+      "id": "b06b55a2e3311fc2a588001acd8c8939b8e2583e0c7f66cfdffb994cee55c7fa",
       "category": "buy",
       "region": "ch",
       "currency": "CHF",
@@ -83,8 +83,8 @@
       "propertyType": "Haus",
       "address": "Villa kaufen - 8280 Kreuzlingen Preis auf",
       "locationLabel": "Kreuzlingen",
-      "priceChf": 2200000.0,
-      "priceLabel": "CHF 2'200'000",
+      "priceChf": null,
+      "priceLabel": "Auf Anfrage",
       "areaSqm": 239.0,
       "rooms": 10.0,
       "url": "https://realadvisor.ch/de/kaufen/haus/8280-kreuzlingen-YJDA-RGX4",
@@ -92,13 +92,13 @@
       "lon": 9.1804,
       "distanceKm": 0.0,
       "geoPrecision": "locality",
-      "qualityNote": "Preis auf Anfrage im Quelltext",
-      "pricePerSqm": 9205,
-      "firstSeen": "2026-12-10T03:28:17.365937+00:00",
-      "priceValuation": "mittel"
+      "qualityNote": "Preis auf Anfrage oder nicht sauber extrahiert",
+      "pricePerSqm": null,
+      "firstSeen": "2026-12-14T14:38:08.476746+00:00",
+      "priceValuation": null
     },
     {
-      "id": "dd0934b06526d6b4807b8039502dc93510f109150263c7f524c7621edbc0f5a2",
+      "id": "23268d0f62f2dfc48bab7af58dda9504af96b633953f8f52764c4e37c3b6b7da",
       "category": "buy",
       "region": "ch",
       "currency": "CHF",
@@ -118,7 +118,7 @@
       "geoPrecision": "locality",
       "qualityNote": "Preis auf Anfrage oder nicht sauber extrahiert",
       "pricePerSqm": null,
-      "firstSeen": "2026-12-11T15:32:36.206965+00:00",
+      "firstSeen": "2026-12-14T14:38:08.476746+00:00",
       "priceValuation": null
     },
     {
@@ -242,30 +242,6 @@
       "priceValuation": "guenstig"
     },
     {
-      "id": "d92402c2ac06076879299ab7efeca598f6e747c113c2565a093681077fad01c5",
-      "category": "buy",
-      "region": "ch",
-      "currency": "CHF",
-      "source": "RealAdvisor Bottighofen",
-      "title": "Anwesen mit Charakter und Raum für Ihre Visionen",
-      "propertyType": "Haus",
-      "address": "Einfamilienhaus kaufen - 8598 Bottighofen Preis auf",
-      "locationLabel": "Bottighofen",
-      "priceChf": 1890000.0,
-      "priceLabel": "CHF 1'890'000",
-      "areaSqm": 260.0,
-      "rooms": 6.5,
-      "url": "https://realadvisor.ch/de/kaufen/haus/8598-bottighofen-Y26M-W54B",
-      "lat": 47.6394,
-      "lon": 9.2086,
-      "distanceKm": 2.23,
-      "geoPrecision": "locality",
-      "qualityNote": "Preis auf Anfrage im Quelltext",
-      "pricePerSqm": 7269,
-      "firstSeen": "2026-12-08T02:28:24.283416+00:00",
-      "priceValuation": "guenstig"
-    },
-    {
       "id": "82a65619f0d99dcec87fef49052ce508320b9e2af4c83be469477365b8a17509",
       "category": "buy",
       "region": "ch",
@@ -288,6 +264,30 @@
       "pricePerSqm": 9692,
       "firstSeen": "2026-11-28T08:08:49.906431+00:00",
       "priceValuation": "teuer"
+    },
+    {
+      "id": "d92402c2ac06076879299ab7efeca598f6e747c113c2565a093681077fad01c5",
+      "category": "buy",
+      "region": "ch",
+      "currency": "CHF",
+      "source": "RealAdvisor Bottighofen",
+      "title": "Anwesen mit Charakter und Raum für Ihre Visionen",
+      "propertyType": "Haus",
+      "address": "Einfamilienhaus kaufen - 8598 Bottighofen Preis auf",
+      "locationLabel": "Bottighofen",
+      "priceChf": 1890000.0,
+      "priceLabel": "CHF 1'890'000",
+      "areaSqm": 260.0,
+      "rooms": 6.5,
+      "url": "https://realadvisor.ch/de/kaufen/haus/8598-bottighofen-Y26M-W54B",
+      "lat": 47.6394,
+      "lon": 9.2086,
+      "distanceKm": 2.23,
+      "geoPrecision": "locality",
+      "qualityNote": "Preis auf Anfrage im Quelltext",
+      "pricePerSqm": 7269,
+      "firstSeen": "2026-12-08T02:28:24.283416+00:00",
+      "priceValuation": "guenstig"
     },
     {
       "id": "97fd2d3b59ef7352c803c794c525c69885556ad21aca628a2e5ba7a055c2e260",
@@ -314,6 +314,30 @@
       "priceValuation": "mittel"
     },
     {
+      "id": "291daeb09106fc9e28a257f58daa87baa8485d938ee7ce97857f59fcc4b8c3ab",
+      "category": "buy",
+      "region": "ch",
+      "currency": "CHF",
+      "source": "RealAdvisor Bottighofen",
+      "title": "Exklusive Eigentumswohnung mit traumhafter Bodenseesicht und privater Sauna",
+      "propertyType": "Wohnung",
+      "address": "Wohnung kaufen - 8598 Bottighofen Preis auf",
+      "locationLabel": "Bottighofen",
+      "priceChf": null,
+      "priceLabel": "Auf Anfrage",
+      "areaSqm": 259.0,
+      "rooms": 5.5,
+      "url": "https://realadvisor.ch/de/kaufen/wohnung/8598-bottighofen-DNXB-9E5J",
+      "lat": 47.6394,
+      "lon": 9.2086,
+      "distanceKm": 2.23,
+      "geoPrecision": "locality",
+      "qualityNote": "Preis auf Anfrage oder nicht sauber extrahiert",
+      "pricePerSqm": null,
+      "firstSeen": "2026-12-14T14:38:08.476746+00:00",
+      "priceValuation": null
+    },
+    {
       "id": "c734b036a6c22bbd6dcca35c4ce1138bcffc9d02b5e0364b935cd4de16493d46",
       "category": "buy",
       "region": "ch",
@@ -338,7 +362,7 @@
       "priceValuation": "mittel"
     },
     {
-      "id": "09718da300f7df05e3eda98c0b18713bcc4d7f0b97a102c57ac3f2645d7cb78e",
+      "id": "29e4145a5fb408ff98f8a0c3a8c017ad4da125f8be24abe586e73d027d573c6b",
       "category": "buy",
       "region": "ch",
       "currency": "CHF",
@@ -358,7 +382,7 @@
       "geoPrecision": "listing-geo",
       "qualityNote": "Preis auf Anfrage oder nicht sauber extrahiert",
       "pricePerSqm": null,
-      "firstSeen": "2026-12-11T15:32:36.206965+00:00",
+      "firstSeen": "2026-12-14T14:38:08.476746+00:00",
       "priceValuation": null
     },
     {
