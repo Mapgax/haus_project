@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-17T13:36:15.071828+00:00",
+  "generatedAt": "2026-12-17T22:27:11.756077+00:00",
   "source": "supabase",
   "references": {
     "ch": {
@@ -44,8 +44,8 @@
   },
   "priceStats": {
     "buy": {
-      "medianPpsqm": 8142,
-      "count": 14
+      "medianPpsqm": 8214,
+      "count": 15
     }
   },
   "listings": [
@@ -98,30 +98,6 @@
       "priceValuation": "guenstig"
     },
     {
-      "id": "23268d0f62f2dfc48bab7af58dda9504af96b633953f8f52764c4e37c3b6b7da",
-      "category": "buy",
-      "region": "ch",
-      "currency": "CHF",
-      "source": "RealAdvisor",
-      "title": "Mehrfamilienhaus mit 3 Einheiten und grossem Garten in Kreuzlingen",
-      "propertyType": "Haus",
-      "address": "Mehrfamilienhaus kaufen - 8280 Kreuzlingen Preis auf",
-      "locationLabel": "Kreuzlingen",
-      "priceChf": null,
-      "priceLabel": "Auf Anfrage",
-      "areaSqm": 170.0,
-      "rooms": 7.0,
-      "url": "https://realadvisor.ch/de/kaufen/gebaude/8280-kreuzlingen-ZZ74-RJ2O",
-      "lat": 47.6458,
-      "lon": 9.1804,
-      "distanceKm": 0.0,
-      "geoPrecision": "locality",
-      "qualityNote": "Preis auf Anfrage oder nicht sauber extrahiert",
-      "pricePerSqm": null,
-      "firstSeen": "2026-12-14T14:38:08.476746+00:00",
-      "priceValuation": null
-    },
-    {
       "id": "e53274c9b9f6cb16dd2ed8947ad58433d5d090b8eebf26bda8f37fe874d6d7f3",
       "category": "buy",
       "region": "ch",
@@ -143,6 +119,30 @@
       "qualityNote": "Preis auf Anfrage oder nicht sauber extrahiert",
       "pricePerSqm": null,
       "firstSeen": "2026-07-05T13:26:52.945951+00:00",
+      "priceValuation": null
+    },
+    {
+      "id": "23268d0f62f2dfc48bab7af58dda9504af96b633953f8f52764c4e37c3b6b7da",
+      "category": "buy",
+      "region": "ch",
+      "currency": "CHF",
+      "source": "RealAdvisor",
+      "title": "Mehrfamilienhaus mit 3 Einheiten und grossem Garten in Kreuzlingen",
+      "propertyType": "Haus",
+      "address": "Mehrfamilienhaus kaufen - 8280 Kreuzlingen Preis auf",
+      "locationLabel": "Kreuzlingen",
+      "priceChf": null,
+      "priceLabel": "Auf Anfrage",
+      "areaSqm": 170.0,
+      "rooms": 7.0,
+      "url": "https://realadvisor.ch/de/kaufen/gebaude/8280-kreuzlingen-ZZ74-RJ2O",
+      "lat": 47.6458,
+      "lon": 9.1804,
+      "distanceKm": 0.0,
+      "geoPrecision": "locality",
+      "qualityNote": "Preis auf Anfrage oder nicht sauber extrahiert",
+      "pricePerSqm": null,
+      "firstSeen": "2026-12-14T14:38:08.476746+00:00",
       "priceValuation": null
     },
     {
@@ -242,6 +242,30 @@
       "priceValuation": "guenstig"
     },
     {
+      "id": "89dc5f723e87c3a3b425ef6755d57d369f352d6a47edc08ee015d623fc6b6330",
+      "category": "buy",
+      "region": "ch",
+      "currency": "CHF",
+      "source": "Lebenswerk (neu)",
+      "title": "Wohnen auf zwei Ebenen. 5.5-Zimmer-Maisonette mit zwei Balkonen und eigener Sauna, Bottighofen TG",
+      "propertyType": "Wohnung",
+      "address": "Sauna, Bottighofen TG 8298 Bottighofen, Maisonettewohnung zum",
+      "locationLabel": "Bottighofen",
+      "priceChf": 1360000.0,
+      "priceLabel": "CHF 1'360'000",
+      "areaSqm": 165.0,
+      "rooms": 5.5,
+      "url": "https://www.lebenswerk.immo/immobilien/wohnung-eigentumswohnung-maisonettewohnung-in-bottighofen-kaufen-478/",
+      "lat": 47.6394,
+      "lon": 9.2086,
+      "distanceKm": 2.23,
+      "geoPrecision": "locality",
+      "qualityNote": "Preis auf Anfrage im Quelltext",
+      "pricePerSqm": 8242,
+      "firstSeen": "2026-12-17T22:26:43.222033+00:00",
+      "priceValuation": "mittel"
+    },
+    {
       "id": "82a65619f0d99dcec87fef49052ce508320b9e2af4c83be469477365b8a17509",
       "category": "buy",
       "region": "ch",
@@ -290,27 +314,27 @@
       "priceValuation": "guenstig"
     },
     {
-      "id": "97fd2d3b59ef7352c803c794c525c69885556ad21aca628a2e5ba7a055c2e260",
+      "id": "039f2aef5bd12bef28801e29ba24dc137636a92e052ae1b3881aa774007f1e37",
       "category": "buy",
       "region": "ch",
       "currency": "CHF",
       "source": "RealAdvisor Bottighofen",
-      "title": "ARCHITEKTONISCHE MEISTERWOHNUNG MIT BODENSEEBLICK",
+      "title": "Exklusive Eigentumswohnung mit traumhafter Bodenseesicht und privater Sauna",
       "propertyType": "Wohnung",
-      "address": "Wohnung kaufen - 8598 Bottighofen",
+      "address": "Wohnung kaufen - 8598 Bottighofen Preis auf",
       "locationLabel": "Bottighofen",
       "priceChf": 2090000.0,
       "priceLabel": "CHF 2'090'000",
       "areaSqm": 259.0,
       "rooms": 5.5,
-      "url": "https://realadvisor.ch/de/kaufen/wohnung/8598-bottighofen-JDXL-E5XR",
+      "url": "https://realadvisor.ch/de/kaufen/wohnung/8598-bottighofen-DNXB-9E5J",
       "lat": 47.6394,
       "lon": 9.2086,
       "distanceKm": 2.23,
       "geoPrecision": "locality",
       "qualityNote": "Preis auf Anfrage im Quelltext",
       "pricePerSqm": 8069,
-      "firstSeen": "2026-11-27T21:39:53.660829+00:00",
+      "firstSeen": "2026-12-05T20:52:39.659879+00:00",
       "priceValuation": "mittel"
     },
     {
