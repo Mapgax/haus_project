@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-17T06:14:50.007190+00:00",
+  "generatedAt": "2026-12-17T13:36:15.071828+00:00",
   "source": "supabase",
   "references": {
     "ch": {
@@ -44,8 +44,8 @@
   },
   "priceStats": {
     "buy": {
-      "medianPpsqm": 8214,
-      "count": 13
+      "medianPpsqm": 8142,
+      "count": 14
     }
   },
   "listings": [
@@ -290,27 +290,27 @@
       "priceValuation": "guenstig"
     },
     {
-      "id": "039f2aef5bd12bef28801e29ba24dc137636a92e052ae1b3881aa774007f1e37",
+      "id": "97fd2d3b59ef7352c803c794c525c69885556ad21aca628a2e5ba7a055c2e260",
       "category": "buy",
       "region": "ch",
       "currency": "CHF",
       "source": "RealAdvisor Bottighofen",
-      "title": "Exklusive Eigentumswohnung mit traumhafter Bodenseesicht und privater Sauna",
+      "title": "ARCHITEKTONISCHE MEISTERWOHNUNG MIT BODENSEEBLICK",
       "propertyType": "Wohnung",
-      "address": "Wohnung kaufen - 8598 Bottighofen Preis auf",
+      "address": "Wohnung kaufen - 8598 Bottighofen",
       "locationLabel": "Bottighofen",
       "priceChf": 2090000.0,
       "priceLabel": "CHF 2'090'000",
       "areaSqm": 259.0,
       "rooms": 5.5,
-      "url": "https://realadvisor.ch/de/kaufen/wohnung/8598-bottighofen-DNXB-9E5J",
+      "url": "https://realadvisor.ch/de/kaufen/wohnung/8598-bottighofen-JDXL-E5XR",
       "lat": 47.6394,
       "lon": 9.2086,
       "distanceKm": 2.23,
       "geoPrecision": "locality",
       "qualityNote": "Preis auf Anfrage im Quelltext",
       "pricePerSqm": 8069,
-      "firstSeen": "2026-12-05T20:52:39.659879+00:00",
+      "firstSeen": "2026-11-27T21:39:53.660829+00:00",
       "priceValuation": "mittel"
     },
     {
@@ -336,6 +336,30 @@
       "pricePerSqm": 8214,
       "firstSeen": "2026-12-02T03:14:17.531041+00:00",
       "priceValuation": "mittel"
+    },
+    {
+      "id": "cdb9efa6dfd040ed7565f32abfee5c88e3b2ea0fcba93f6afb0e28d99b57e25d",
+      "category": "buy",
+      "region": "ch",
+      "currency": "CHF",
+      "source": "RealAdvisor Bottighofen",
+      "title": "Wohnidylle Bottighofen",
+      "propertyType": "Haus",
+      "address": "Gottfried Kellerstrasse 12, 8598 Bottighofen Preis auf",
+      "locationLabel": "Inseratskoordinaten",
+      "priceChf": 1890000.0,
+      "priceLabel": "CHF 1'890'000",
+      "areaSqm": 267.0,
+      "rooms": 7.5,
+      "url": "https://realadvisor.ch/de/kaufen/haus/12-gottfried-kellerstrasse-8598-bottighofen-KGWB-XAOQ",
+      "lat": 47.6343512,
+      "lon": 9.207534,
+      "distanceKm": 2.4,
+      "geoPrecision": "listing-geo",
+      "qualityNote": "Preis auf Anfrage im Quelltext",
+      "pricePerSqm": 7079,
+      "firstSeen": "2026-12-08T18:56:03.935802+00:00",
+      "priceValuation": "guenstig"
     },
     {
       "id": "29e4145a5fb408ff98f8a0c3a8c017ad4da125f8be24abe586e73d027d573c6b",
@@ -408,6 +432,30 @@
       "pricePerSqm": 6500,
       "firstSeen": "2026-11-27T21:39:53.660829+00:00",
       "priceValuation": "guenstig"
+    },
+    {
+      "id": "db32e027cc8b008e1149626356764a5de2cf1ea10beee2619d000bb2e82700b8",
+      "category": "buy",
+      "region": "ch",
+      "currency": "CHF",
+      "source": "Lebenswerk (neu)",
+      "title": "Viel Platz. Wenig Aufwand. Familienwohnen im Wigärtli, Tägerwilen TG",
+      "propertyType": "Wohnung",
+      "address": "Wigärtli, Tägerwilen TG 8274 Tägerwilen, Maisonettewohnung zum",
+      "locationLabel": "Tägerwilen",
+      "priceChf": null,
+      "priceLabel": "Auf Anfrage",
+      "areaSqm": 165.0,
+      "rooms": 5.5,
+      "url": "https://www.lebenswerk.immo/immobilien/wohnung-eigentumswohnung-maisonettewohnung-in-taegerwilen-kaufen-614/",
+      "lat": 47.6564,
+      "lon": 9.1311,
+      "distanceKm": 3.88,
+      "geoPrecision": "locality",
+      "qualityNote": "Preis auf Anfrage oder nicht sauber extrahiert",
+      "pricePerSqm": null,
+      "firstSeen": "2026-12-17T13:35:50.871346+00:00",
+      "priceValuation": null
     },
     {
       "id": "a8203ceaf47fc7ddfb7ee6ce7b09d9913098c5cca1ff70bff96d688895e2048c",
