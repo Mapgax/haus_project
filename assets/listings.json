@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-17T22:27:11.756077+00:00",
+  "generatedAt": "2026-12-18T05:47:54.076382+00:00",
   "source": "supabase",
   "references": {
     "ch": {
@@ -44,8 +44,8 @@
   },
   "priceStats": {
     "buy": {
-      "medianPpsqm": 8214,
-      "count": 15
+      "medianPpsqm": 8228,
+      "count": 14
     }
   },
   "listings": [
@@ -122,7 +122,7 @@
       "priceValuation": null
     },
     {
-      "id": "23268d0f62f2dfc48bab7af58dda9504af96b633953f8f52764c4e37c3b6b7da",
+      "id": "dd0934b06526d6b4807b8039502dc93510f109150263c7f524c7621edbc0f5a2",
       "category": "buy",
       "region": "ch",
       "currency": "CHF",
@@ -142,7 +142,7 @@
       "geoPrecision": "locality",
       "qualityNote": "Preis auf Anfrage oder nicht sauber extrahiert",
       "pricePerSqm": null,
-      "firstSeen": "2026-12-14T14:38:08.476746+00:00",
+      "firstSeen": "2026-12-11T15:32:36.206965+00:00",
       "priceValuation": null
     },
     {
@@ -266,30 +266,6 @@
       "priceValuation": "mittel"
     },
     {
-      "id": "82a65619f0d99dcec87fef49052ce508320b9e2af4c83be469477365b8a17509",
-      "category": "buy",
-      "region": "ch",
-      "currency": "CHF",
-      "source": "RealAdvisor Bottighofen",
-      "title": "Viel Raum für Familienleben in begehrter Wohnlage nahe dem See.",
-      "propertyType": "Haus",
-      "address": "Einfamilienhaus kaufen - 8598 Bottighofen",
-      "locationLabel": "Bottighofen",
-      "priceChf": 1890000.0,
-      "priceLabel": "CHF 1'890'000",
-      "areaSqm": 195.0,
-      "rooms": 6.5,
-      "url": "https://realadvisor.ch/de/kaufen/haus/8598-bottighofen-YBG4-PNLM",
-      "lat": 47.6394,
-      "lon": 9.2086,
-      "distanceKm": 2.23,
-      "geoPrecision": "locality",
-      "qualityNote": "Preis auf Anfrage im Quelltext",
-      "pricePerSqm": 9692,
-      "firstSeen": "2026-11-28T08:08:49.906431+00:00",
-      "priceValuation": "teuer"
-    },
-    {
       "id": "d92402c2ac06076879299ab7efeca598f6e747c113c2565a093681077fad01c5",
       "category": "buy",
       "region": "ch",
@@ -312,6 +288,30 @@
       "pricePerSqm": 7269,
       "firstSeen": "2026-12-08T02:28:24.283416+00:00",
       "priceValuation": "guenstig"
+    },
+    {
+      "id": "82a65619f0d99dcec87fef49052ce508320b9e2af4c83be469477365b8a17509",
+      "category": "buy",
+      "region": "ch",
+      "currency": "CHF",
+      "source": "RealAdvisor Bottighofen",
+      "title": "Viel Raum für Familienleben in begehrter Wohnlage nahe dem See.",
+      "propertyType": "Haus",
+      "address": "Einfamilienhaus kaufen - 8598 Bottighofen",
+      "locationLabel": "Bottighofen",
+      "priceChf": 1890000.0,
+      "priceLabel": "CHF 1'890'000",
+      "areaSqm": 195.0,
+      "rooms": 6.5,
+      "url": "https://realadvisor.ch/de/kaufen/haus/8598-bottighofen-YBG4-PNLM",
+      "lat": 47.6394,
+      "lon": 9.2086,
+      "distanceKm": 2.23,
+      "geoPrecision": "locality",
+      "qualityNote": "Preis auf Anfrage im Quelltext",
+      "pricePerSqm": 9692,
+      "firstSeen": "2026-11-28T08:08:49.906431+00:00",
+      "priceValuation": "teuer"
     },
     {
       "id": "039f2aef5bd12bef28801e29ba24dc137636a92e052ae1b3881aa774007f1e37",
@@ -386,7 +386,7 @@
       "priceValuation": "guenstig"
     },
     {
-      "id": "29e4145a5fb408ff98f8a0c3a8c017ad4da125f8be24abe586e73d027d573c6b",
+      "id": "09718da300f7df05e3eda98c0b18713bcc4d7f0b97a102c57ac3f2645d7cb78e",
       "category": "buy",
       "region": "ch",
       "currency": "CHF",
@@ -406,7 +406,7 @@
       "geoPrecision": "listing-geo",
       "qualityNote": "Preis auf Anfrage oder nicht sauber extrahiert",
       "pricePerSqm": null,
-      "firstSeen": "2026-12-14T14:38:08.476746+00:00",
+      "firstSeen": "2026-12-11T15:32:36.206965+00:00",
       "priceValuation": null
     },
     {
@@ -480,30 +480,6 @@
       "pricePerSqm": null,
       "firstSeen": "2026-12-17T13:35:50.871346+00:00",
       "priceValuation": null
-    },
-    {
-      "id": "a8203ceaf47fc7ddfb7ee6ce7b09d9913098c5cca1ff70bff96d688895e2048c",
-      "category": "buy",
-      "region": "ch",
-      "currency": "CHF",
-      "source": "RealAdvisor Tägerwilen",
-      "title": "*Maison*",
-      "propertyType": "Haus",
-      "address": "Forenbühlstrasse 16, 8274 Tägerwilen",
-      "locationLabel": "Inseratskoordinaten",
-      "priceChf": 1350000.0,
-      "priceLabel": "CHF 1'350'000",
-      "areaSqm": 561.0,
-      "rooms": 6.0,
-      "url": "https://realadvisor.ch/de/kaufen/haus/16-forenbuhlstrasse-8274-tagerwilen-33R7-DPQ3",
-      "lat": 47.6499142351477,
-      "lon": 9.12796471931927,
-      "distanceKm": 3.95,
-      "geoPrecision": "listing-geo",
-      "qualityNote": null,
-      "pricePerSqm": 2406,
-      "firstSeen": "2026-12-16T08:51:45.538448+00:00",
-      "priceValuation": "guenstig"
     },
     {
       "id": "d10c7e9b94c72c00330c5272de1d382222d62d828dbeab2ea613ff7d0f87dec6",
