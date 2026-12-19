@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-19T12:39:13.634197+00:00",
+  "generatedAt": "2026-12-19T21:43:06.908914+00:00",
   "source": "supabase",
   "references": {
     "ch": {
@@ -98,30 +98,6 @@
       "priceValuation": "guenstig"
     },
     {
-      "id": "dd0934b06526d6b4807b8039502dc93510f109150263c7f524c7621edbc0f5a2",
-      "category": "buy",
-      "region": "ch",
-      "currency": "CHF",
-      "source": "RealAdvisor",
-      "title": "Mehrfamilienhaus mit 3 Einheiten und grossem Garten in Kreuzlingen",
-      "propertyType": "Haus",
-      "address": "Mehrfamilienhaus kaufen - 8280 Kreuzlingen Preis auf",
-      "locationLabel": "Kreuzlingen",
-      "priceChf": null,
-      "priceLabel": "Auf Anfrage",
-      "areaSqm": 170.0,
-      "rooms": 7.0,
-      "url": "https://realadvisor.ch/de/kaufen/gebaude/8280-kreuzlingen-ZZ74-RJ2O",
-      "lat": 47.6458,
-      "lon": 9.1804,
-      "distanceKm": 0.0,
-      "geoPrecision": "locality",
-      "qualityNote": "Preis auf Anfrage oder nicht sauber extrahiert",
-      "pricePerSqm": null,
-      "firstSeen": "2026-12-11T15:32:36.206965+00:00",
-      "priceValuation": null
-    },
-    {
       "id": "e53274c9b9f6cb16dd2ed8947ad58433d5d090b8eebf26bda8f37fe874d6d7f3",
       "category": "buy",
       "region": "ch",
@@ -143,6 +119,30 @@
       "qualityNote": "Preis auf Anfrage oder nicht sauber extrahiert",
       "pricePerSqm": null,
       "firstSeen": "2026-07-05T13:26:52.945951+00:00",
+      "priceValuation": null
+    },
+    {
+      "id": "dd0934b06526d6b4807b8039502dc93510f109150263c7f524c7621edbc0f5a2",
+      "category": "buy",
+      "region": "ch",
+      "currency": "CHF",
+      "source": "RealAdvisor",
+      "title": "Mehrfamilienhaus mit 3 Einheiten und grossem Garten in Kreuzlingen",
+      "propertyType": "Haus",
+      "address": "Mehrfamilienhaus kaufen - 8280 Kreuzlingen Preis auf",
+      "locationLabel": "Kreuzlingen",
+      "priceChf": null,
+      "priceLabel": "Auf Anfrage",
+      "areaSqm": 170.0,
+      "rooms": 7.0,
+      "url": "https://realadvisor.ch/de/kaufen/gebaude/8280-kreuzlingen-ZZ74-RJ2O",
+      "lat": 47.6458,
+      "lon": 9.1804,
+      "distanceKm": 0.0,
+      "geoPrecision": "locality",
+      "qualityNote": "Preis auf Anfrage oder nicht sauber extrahiert",
+      "pricePerSqm": null,
+      "firstSeen": "2026-12-11T15:32:36.206965+00:00",
       "priceValuation": null
     },
     {
