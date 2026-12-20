@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-20T05:26:40.701250+00:00",
+  "generatedAt": "2026-12-20T12:44:34.834841+00:00",
   "source": "supabase",
   "references": {
     "ch": {
@@ -98,30 +98,6 @@
       "priceValuation": "guenstig"
     },
     {
-      "id": "e53274c9b9f6cb16dd2ed8947ad58433d5d090b8eebf26bda8f37fe874d6d7f3",
-      "category": "buy",
-      "region": "ch",
-      "currency": "CHF",
-      "source": "Immolang",
-      "title": "SOLIDES 5 1/2 ZIMMER-EINFAMILIENHAUS MIT DOPPELGARAGE, KREUZLINGEN",
-      "propertyType": "Haus",
-      "address": "Kreuzlingen",
-      "locationLabel": "Kreuzlingen",
-      "priceChf": null,
-      "priceLabel": "Auf Anfrage",
-      "areaSqm": 160.0,
-      "rooms": 5.5,
-      "url": "https://immolang.ch/id-5-1-2-zimmer-einfamilienhaus-kreuzlingen.html",
-      "lat": 47.6458,
-      "lon": 9.1804,
-      "distanceKm": 0.0,
-      "geoPrecision": "locality",
-      "qualityNote": "Preis auf Anfrage oder nicht sauber extrahiert",
-      "pricePerSqm": null,
-      "firstSeen": "2026-07-05T13:26:52.945951+00:00",
-      "priceValuation": null
-    },
-    {
       "id": "dd0934b06526d6b4807b8039502dc93510f109150263c7f524c7621edbc0f5a2",
       "category": "buy",
       "region": "ch",
@@ -143,6 +119,30 @@
       "qualityNote": "Preis auf Anfrage oder nicht sauber extrahiert",
       "pricePerSqm": null,
       "firstSeen": "2026-12-11T15:32:36.206965+00:00",
+      "priceValuation": null
+    },
+    {
+      "id": "e53274c9b9f6cb16dd2ed8947ad58433d5d090b8eebf26bda8f37fe874d6d7f3",
+      "category": "buy",
+      "region": "ch",
+      "currency": "CHF",
+      "source": "Immolang",
+      "title": "SOLIDES 5 1/2 ZIMMER-EINFAMILIENHAUS MIT DOPPELGARAGE, KREUZLINGEN",
+      "propertyType": "Haus",
+      "address": "Kreuzlingen",
+      "locationLabel": "Kreuzlingen",
+      "priceChf": null,
+      "priceLabel": "Auf Anfrage",
+      "areaSqm": 160.0,
+      "rooms": 5.5,
+      "url": "https://immolang.ch/id-5-1-2-zimmer-einfamilienhaus-kreuzlingen.html",
+      "lat": 47.6458,
+      "lon": 9.1804,
+      "distanceKm": 0.0,
+      "geoPrecision": "locality",
+      "qualityNote": "Preis auf Anfrage oder nicht sauber extrahiert",
+      "pricePerSqm": null,
+      "firstSeen": "2026-07-05T13:26:52.945951+00:00",
       "priceValuation": null
     },
     {
