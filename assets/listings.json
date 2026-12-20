@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-19T21:43:06.908914+00:00",
+  "generatedAt": "2026-12-20T05:26:40.701250+00:00",
   "source": "supabase",
   "references": {
     "ch": {
@@ -44,8 +44,8 @@
   },
   "priceStats": {
     "buy": {
-      "medianPpsqm": 8228,
-      "count": 14
+      "medianPpsqm": 8214,
+      "count": 13
     }
   },
   "listings": [
@@ -240,30 +240,6 @@
       "pricePerSqm": 6318,
       "firstSeen": "2026-11-04T00:56:40.347684+00:00",
       "priceValuation": "guenstig"
-    },
-    {
-      "id": "89dc5f723e87c3a3b425ef6755d57d369f352d6a47edc08ee015d623fc6b6330",
-      "category": "buy",
-      "region": "ch",
-      "currency": "CHF",
-      "source": "Lebenswerk (neu)",
-      "title": "Wohnen auf zwei Ebenen. 5.5-Zimmer-Maisonette mit zwei Balkonen und eigener Sauna, Bottighofen TG",
-      "propertyType": "Wohnung",
-      "address": "Sauna, Bottighofen TG 8298 Bottighofen, Maisonettewohnung zum",
-      "locationLabel": "Bottighofen",
-      "priceChf": 1360000.0,
-      "priceLabel": "CHF 1'360'000",
-      "areaSqm": 165.0,
-      "rooms": 5.5,
-      "url": "https://www.lebenswerk.immo/immobilien/wohnung-eigentumswohnung-maisonettewohnung-in-bottighofen-kaufen-478/",
-      "lat": 47.6394,
-      "lon": 9.2086,
-      "distanceKm": 2.23,
-      "geoPrecision": "locality",
-      "qualityNote": "Preis auf Anfrage im Quelltext",
-      "pricePerSqm": 8242,
-      "firstSeen": "2026-12-17T22:26:43.222033+00:00",
-      "priceValuation": "mittel"
     },
     {
       "id": "82a65619f0d99dcec87fef49052ce508320b9e2af4c83be469477365b8a17509",
