@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-22T23:27:47.242129+00:00",
+  "generatedAt": "2026-12-23T06:22:23.075054+00:00",
   "source": "supabase",
   "references": {
     "ch": {
@@ -44,8 +44,8 @@
   },
   "priceStats": {
     "buy": {
-      "medianPpsqm": 8274,
-      "count": 14
+      "medianPpsqm": 8333,
+      "count": 13
     }
   },
   "listings": [
@@ -360,30 +360,6 @@
       "pricePerSqm": 8214,
       "firstSeen": "2026-12-02T03:14:17.531041+00:00",
       "priceValuation": "mittel"
-    },
-    {
-      "id": "cdb9efa6dfd040ed7565f32abfee5c88e3b2ea0fcba93f6afb0e28d99b57e25d",
-      "category": "buy",
-      "region": "ch",
-      "currency": "CHF",
-      "source": "RealAdvisor Bottighofen",
-      "title": "Wohnidylle Bottighofen",
-      "propertyType": "Haus",
-      "address": "Gottfried Kellerstrasse 12, 8598 Bottighofen Preis auf",
-      "locationLabel": "Inseratskoordinaten",
-      "priceChf": 1890000.0,
-      "priceLabel": "CHF 1'890'000",
-      "areaSqm": 267.0,
-      "rooms": 7.5,
-      "url": "https://realadvisor.ch/de/kaufen/haus/12-gottfried-kellerstrasse-8598-bottighofen-KGWB-XAOQ",
-      "lat": 47.6343512,
-      "lon": 9.207534,
-      "distanceKm": 2.4,
-      "geoPrecision": "listing-geo",
-      "qualityNote": "Preis auf Anfrage im Quelltext",
-      "pricePerSqm": 7079,
-      "firstSeen": "2026-12-08T18:56:03.935802+00:00",
-      "priceValuation": "guenstig"
     },
     {
       "id": "c0957759e1953663c50cd83f8983362715085224577c1f7efd10a21a6e57731f",
