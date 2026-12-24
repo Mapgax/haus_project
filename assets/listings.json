@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-24T06:31:45.808291+00:00",
+  "generatedAt": "2026-12-24T19:04:46.742443+00:00",
   "source": "supabase",
   "references": {
     "ch": {
@@ -44,8 +44,8 @@
   },
   "priceStats": {
     "buy": {
-      "medianPpsqm": 8333,
-      "count": 13
+      "medianPpsqm": 8405,
+      "count": 12
     }
   },
   "listings": [
@@ -74,31 +74,7 @@
       "priceValuation": "mittel"
     },
     {
-      "id": "a0b6d12a16eb14d680a0578531e87d1dd60c84fdebf602d434dddf95dfddb576",
-      "category": "buy",
-      "region": "ch",
-      "currency": "CHF",
-      "source": "RealAdvisor",
-      "title": "Entdecken Sie Ihren Inselschatz auf der Reichenau DE!",
-      "propertyType": "Haus",
-      "address": "Einfamilienhaus kaufen - 8280 Kreuzlingen",
-      "locationLabel": "Kreuzlingen",
-      "priceChf": 1850000.0,
-      "priceLabel": "CHF 1'850'000",
-      "areaSqm": 200.0,
-      "rooms": 10.0,
-      "url": "https://realadvisor.ch/de/kaufen/haus/8280-kreuzlingen-RNG4-M4NR",
-      "lat": 47.6458,
-      "lon": 9.1804,
-      "distanceKm": 0.0,
-      "geoPrecision": "locality",
-      "qualityNote": "Preis auf Anfrage im Quelltext",
-      "pricePerSqm": 9250,
-      "firstSeen": "2026-12-16T21:23:19.098784+00:00",
-      "priceValuation": "teuer"
-    },
-    {
-      "id": "d117784a1b8c6cf8d9ad853297bc508510a30f59988e6b3f545d2eb958b07ef1",
+      "id": "feaed55346e2cb6ffc09b8d9ed064b427824134f0403bda7e88de98226fc4f81",
       "category": "buy",
       "region": "ch",
       "currency": "CHF",
@@ -109,7 +85,7 @@
       "locationLabel": "Kreuzlingen",
       "priceChf": 1850000.0,
       "priceLabel": "CHF 1'850'000",
-      "areaSqm": 280.0,
+      "areaSqm": 200.0,
       "rooms": 10.0,
       "url": "https://realadvisor.ch/de/kaufen/haus/8280-kreuzlingen-YJDA-RGX4",
       "lat": 47.6458,
@@ -117,9 +93,9 @@
       "distanceKm": 0.0,
       "geoPrecision": "locality",
       "qualityNote": "Preis auf Anfrage im Quelltext",
-      "pricePerSqm": 6607,
-      "firstSeen": "2026-12-17T06:14:27.272815+00:00",
-      "priceValuation": "guenstig"
+      "pricePerSqm": 9250,
+      "firstSeen": "2026-12-24T19:04:29.419642+00:00",
+      "priceValuation": "teuer"
     },
     {
       "id": "e53274c9b9f6cb16dd2ed8947ad58433d5d090b8eebf26bda8f37fe874d6d7f3",
@@ -242,30 +218,6 @@
       "priceValuation": "guenstig"
     },
     {
-      "id": "82a65619f0d99dcec87fef49052ce508320b9e2af4c83be469477365b8a17509",
-      "category": "buy",
-      "region": "ch",
-      "currency": "CHF",
-      "source": "RealAdvisor Bottighofen",
-      "title": "Viel Raum für Familienleben in begehrter Wohnlage nahe dem See.",
-      "propertyType": "Haus",
-      "address": "Einfamilienhaus kaufen - 8598 Bottighofen",
-      "locationLabel": "Bottighofen",
-      "priceChf": 1890000.0,
-      "priceLabel": "CHF 1'890'000",
-      "areaSqm": 195.0,
-      "rooms": 6.5,
-      "url": "https://realadvisor.ch/de/kaufen/haus/8598-bottighofen-YBG4-PNLM",
-      "lat": 47.6394,
-      "lon": 9.2086,
-      "distanceKm": 2.23,
-      "geoPrecision": "locality",
-      "qualityNote": "Preis auf Anfrage im Quelltext",
-      "pricePerSqm": 9692,
-      "firstSeen": "2026-11-28T08:08:49.906431+00:00",
-      "priceValuation": "teuer"
-    },
-    {
       "id": "9847f97db3ffa709243f6f736c4a8dc1761181f220e27f53e7a7d3e77802404b",
       "category": "buy",
       "region": "ch",
@@ -288,6 +240,30 @@
       "pricePerSqm": 7269,
       "firstSeen": "2026-12-23T14:12:29.252650+00:00",
       "priceValuation": "guenstig"
+    },
+    {
+      "id": "82a65619f0d99dcec87fef49052ce508320b9e2af4c83be469477365b8a17509",
+      "category": "buy",
+      "region": "ch",
+      "currency": "CHF",
+      "source": "RealAdvisor Bottighofen",
+      "title": "Viel Raum für Familienleben in begehrter Wohnlage nahe dem See.",
+      "propertyType": "Haus",
+      "address": "Einfamilienhaus kaufen - 8598 Bottighofen",
+      "locationLabel": "Bottighofen",
+      "priceChf": 1890000.0,
+      "priceLabel": "CHF 1'890'000",
+      "areaSqm": 195.0,
+      "rooms": 6.5,
+      "url": "https://realadvisor.ch/de/kaufen/haus/8598-bottighofen-YBG4-PNLM",
+      "lat": 47.6394,
+      "lon": 9.2086,
+      "distanceKm": 2.23,
+      "geoPrecision": "locality",
+      "qualityNote": "Preis auf Anfrage im Quelltext",
+      "pricePerSqm": 9692,
+      "firstSeen": "2026-11-28T08:08:49.906431+00:00",
+      "priceValuation": "teuer"
     },
     {
       "id": "039f2aef5bd12bef28801e29ba24dc137636a92e052ae1b3881aa774007f1e37",
