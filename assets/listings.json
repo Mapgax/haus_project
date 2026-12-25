@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-25T06:33:27.051169+00:00",
+  "generatedAt": "2026-12-25T19:00:38.004715+00:00",
   "source": "supabase",
   "references": {
     "ch": {
@@ -44,8 +44,8 @@
   },
   "priceStats": {
     "buy": {
-      "medianPpsqm": 8274,
-      "count": 12
+      "medianPpsqm": 8242,
+      "count": 15
     }
   },
   "listings": [
@@ -96,6 +96,30 @@
       "pricePerSqm": 6607,
       "firstSeen": "2026-12-17T06:14:27.272815+00:00",
       "priceValuation": "guenstig"
+    },
+    {
+      "id": "9bcda64e51d0a7c7069ecbe6515bda66f3af052c1022a567dceea978b293bb9b",
+      "category": "buy",
+      "region": "ch",
+      "currency": "CHF",
+      "source": "RealAdvisor",
+      "title": "Entdecken Sie Ihren Inselschatz auf der Reichenau DE!",
+      "propertyType": "Haus",
+      "address": "Einfamilienhaus kaufen - 8280 Kreuzlingen",
+      "locationLabel": "Kreuzlingen",
+      "priceChf": 1850000.0,
+      "priceLabel": "CHF 1'850'000",
+      "areaSqm": 200.0,
+      "rooms": 10.0,
+      "url": "https://realadvisor.ch/de/kaufen/haus/8280-kreuzlingen-LDX9-77AZ",
+      "lat": 47.6458,
+      "lon": 9.1804,
+      "distanceKm": 0.0,
+      "geoPrecision": "locality",
+      "qualityNote": "Preis auf Anfrage im Quelltext",
+      "pricePerSqm": 9250,
+      "firstSeen": "2026-12-25T19:00:15.320627+00:00",
+      "priceValuation": "teuer"
     },
     {
       "id": "e53274c9b9f6cb16dd2ed8947ad58433d5d090b8eebf26bda8f37fe874d6d7f3",
@@ -218,28 +242,28 @@
       "priceValuation": "guenstig"
     },
     {
-      "id": "9847f97db3ffa709243f6f736c4a8dc1761181f220e27f53e7a7d3e77802404b",
+      "id": "89dc5f723e87c3a3b425ef6755d57d369f352d6a47edc08ee015d623fc6b6330",
       "category": "buy",
       "region": "ch",
       "currency": "CHF",
-      "source": "RealAdvisor Bottighofen",
-      "title": "Anwesen mit Charakter und Raum für Ihre Visionen",
-      "propertyType": "Haus",
-      "address": "Einfamilienhaus kaufen - 8598 Bottighofen Preis auf",
+      "source": "Lebenswerk (neu)",
+      "title": "Wohnen auf zwei Ebenen. 5.5-Zimmer-Maisonette mit zwei Balkonen und eigener Sauna, Bottighofen TG",
+      "propertyType": "Wohnung",
+      "address": "Sauna, Bottighofen TG 8298 Bottighofen, Maisonettewohnung zum",
       "locationLabel": "Bottighofen",
-      "priceChf": 1890000.0,
-      "priceLabel": "CHF 1'890'000",
-      "areaSqm": 260.0,
-      "rooms": 6.5,
-      "url": "https://realadvisor.ch/de/kaufen/haus/8598-bottighofen-6V7G-OE2G",
+      "priceChf": 1360000.0,
+      "priceLabel": "CHF 1'360'000",
+      "areaSqm": 165.0,
+      "rooms": 5.5,
+      "url": "https://www.lebenswerk.immo/immobilien/wohnung-eigentumswohnung-maisonettewohnung-in-bottighofen-kaufen-478/",
       "lat": 47.6394,
       "lon": 9.2086,
       "distanceKm": 2.23,
       "geoPrecision": "locality",
       "qualityNote": "Preis auf Anfrage im Quelltext",
-      "pricePerSqm": 7269,
-      "firstSeen": "2026-12-23T14:12:29.252650+00:00",
-      "priceValuation": "guenstig"
+      "pricePerSqm": 8242,
+      "firstSeen": "2026-12-17T22:26:43.222033+00:00",
+      "priceValuation": "mittel"
     },
     {
       "id": "82a65619f0d99dcec87fef49052ce508320b9e2af4c83be469477365b8a17509",
@@ -264,6 +288,30 @@
       "pricePerSqm": 9692,
       "firstSeen": "2026-11-28T08:08:49.906431+00:00",
       "priceValuation": "teuer"
+    },
+    {
+      "id": "9847f97db3ffa709243f6f736c4a8dc1761181f220e27f53e7a7d3e77802404b",
+      "category": "buy",
+      "region": "ch",
+      "currency": "CHF",
+      "source": "RealAdvisor Bottighofen",
+      "title": "Anwesen mit Charakter und Raum für Ihre Visionen",
+      "propertyType": "Haus",
+      "address": "Einfamilienhaus kaufen - 8598 Bottighofen Preis auf",
+      "locationLabel": "Bottighofen",
+      "priceChf": 1890000.0,
+      "priceLabel": "CHF 1'890'000",
+      "areaSqm": 260.0,
+      "rooms": 6.5,
+      "url": "https://realadvisor.ch/de/kaufen/haus/8598-bottighofen-6V7G-OE2G",
+      "lat": 47.6394,
+      "lon": 9.2086,
+      "distanceKm": 2.23,
+      "geoPrecision": "locality",
+      "qualityNote": "Preis auf Anfrage im Quelltext",
+      "pricePerSqm": 7269,
+      "firstSeen": "2026-12-23T14:12:29.252650+00:00",
+      "priceValuation": "guenstig"
     },
     {
       "id": "97fd2d3b59ef7352c803c794c525c69885556ad21aca628a2e5ba7a055c2e260",
@@ -312,6 +360,30 @@
       "pricePerSqm": 8214,
       "firstSeen": "2026-12-02T03:14:17.531041+00:00",
       "priceValuation": "mittel"
+    },
+    {
+      "id": "58398bb2aa40a4a880368a57e4c1d41977f993cae5e8f062350b85d46091439a",
+      "category": "buy",
+      "region": "ch",
+      "currency": "CHF",
+      "source": "RealAdvisor Bottighofen",
+      "title": "Eine Wohnoase der Extraklasse, stilvoll modernisiert, grosszügig und mit viel Privatsphäre",
+      "propertyType": "Haus",
+      "address": "Pfaffenwiesstrasse 23, 8598 Bottighofen Preis auf",
+      "locationLabel": "Inseratskoordinaten",
+      "priceChf": 1890000.0,
+      "priceLabel": "CHF 1'890'000",
+      "areaSqm": 264.0,
+      "rooms": 7.5,
+      "url": "https://realadvisor.ch/de/kaufen/haus/23-pfaffenwiesstrasse-8598-bottighofen-GDB7-G2JQ",
+      "lat": 47.6338026,
+      "lon": 9.2088068,
+      "distanceKm": 2.51,
+      "geoPrecision": "listing-geo",
+      "qualityNote": "Preis auf Anfrage im Quelltext",
+      "pricePerSqm": 7159,
+      "firstSeen": "2026-12-25T19:00:15.320627+00:00",
+      "priceValuation": "guenstig"
     },
     {
       "id": "09718da300f7df05e3eda98c0b18713bcc4d7f0b97a102c57ac3f2645d7cb78e",
