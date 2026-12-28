@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-27T22:39:33.500667+00:00",
+  "generatedAt": "2026-12-28T07:04:34.784148+00:00",
   "source": "supabase",
   "references": {
     "ch": {
@@ -44,8 +44,8 @@
   },
   "priceStats": {
     "buy": {
-      "medianPpsqm": 8288,
-      "count": 14
+      "medianPpsqm": 8333,
+      "count": 13
     }
   },
   "listings": [
@@ -74,7 +74,31 @@
       "priceValuation": "mittel"
     },
     {
-      "id": "feaed55346e2cb6ffc09b8d9ed064b427824134f0403bda7e88de98226fc4f81",
+      "id": "9bcda64e51d0a7c7069ecbe6515bda66f3af052c1022a567dceea978b293bb9b",
+      "category": "buy",
+      "region": "ch",
+      "currency": "CHF",
+      "source": "RealAdvisor",
+      "title": "Entdecken Sie Ihren Inselschatz auf der Reichenau DE!",
+      "propertyType": "Haus",
+      "address": "Einfamilienhaus kaufen - 8280 Kreuzlingen",
+      "locationLabel": "Kreuzlingen",
+      "priceChf": 1850000.0,
+      "priceLabel": "CHF 1'850'000",
+      "areaSqm": 200.0,
+      "rooms": 10.0,
+      "url": "https://realadvisor.ch/de/kaufen/haus/8280-kreuzlingen-LDX9-77AZ",
+      "lat": 47.6458,
+      "lon": 9.1804,
+      "distanceKm": 0.0,
+      "geoPrecision": "locality",
+      "qualityNote": "Preis auf Anfrage im Quelltext",
+      "pricePerSqm": 9250,
+      "firstSeen": "2026-12-25T19:00:15.320627+00:00",
+      "priceValuation": "teuer"
+    },
+    {
+      "id": "d1e667c97377030f5165ec1550da162d081a4deb14241f36d71a774065ba5013",
       "category": "buy",
       "region": "ch",
       "currency": "CHF",
@@ -83,8 +107,8 @@
       "propertyType": "Haus",
       "address": "Villa kaufen - 8280 Kreuzlingen Preis auf",
       "locationLabel": "Kreuzlingen",
-      "priceChf": 1850000.0,
-      "priceLabel": "CHF 1'850'000",
+      "priceChf": null,
+      "priceLabel": "Auf Anfrage",
       "areaSqm": 200.0,
       "rooms": 10.0,
       "url": "https://realadvisor.ch/de/kaufen/haus/8280-kreuzlingen-YJDA-RGX4",
@@ -92,10 +116,10 @@
       "lon": 9.1804,
       "distanceKm": 0.0,
       "geoPrecision": "locality",
-      "qualityNote": "Preis auf Anfrage im Quelltext",
-      "pricePerSqm": 9250,
-      "firstSeen": "2026-12-24T19:04:29.419642+00:00",
-      "priceValuation": "teuer"
+      "qualityNote": "Preis auf Anfrage oder nicht sauber extrahiert",
+      "pricePerSqm": null,
+      "firstSeen": "2026-12-28T07:04:05.553115+00:00",
+      "priceValuation": null
     },
     {
       "id": "e53274c9b9f6cb16dd2ed8947ad58433d5d090b8eebf26bda8f37fe874d6d7f3",
@@ -194,30 +218,6 @@
       "priceValuation": "mittel"
     },
     {
-      "id": "cebee69ed6dad85267cab538eea98be6ecb76d03fb36e0434195d00264991b27",
-      "category": "buy",
-      "region": "ch",
-      "currency": "CHF",
-      "source": "RealAdvisor",
-      "title": "Exklusive 5.5-Zimmer-Attikawohnung mit Seeblick",
-      "propertyType": "Wohnung",
-      "address": "Romanshornerstrasse 90, 8280 Kreuzlingen",
-      "locationLabel": "Inseratskoordinaten",
-      "priceChf": 1390000.0,
-      "priceLabel": "CHF 1'390'000",
-      "areaSqm": 220.0,
-      "rooms": 5.5,
-      "url": "https://realadvisor.ch/de/kaufen/wohnung/90-romanshornerstrasse-8280-kreuzlingen-KRN5-J6PP",
-      "lat": 47.6392233,
-      "lon": 9.1957788,
-      "distanceKm": 1.36,
-      "geoPrecision": "listing-geo",
-      "qualityNote": "Preis auf Anfrage im Quelltext",
-      "pricePerSqm": 6318,
-      "firstSeen": "2026-11-04T00:56:40.347684+00:00",
-      "priceValuation": "guenstig"
-    },
-    {
       "id": "89dc5f723e87c3a3b425ef6755d57d369f352d6a47edc08ee015d623fc6b6330",
       "category": "buy",
       "region": "ch",
@@ -290,7 +290,31 @@
       "priceValuation": "teuer"
     },
     {
-      "id": "039f2aef5bd12bef28801e29ba24dc137636a92e052ae1b3881aa774007f1e37",
+      "id": "97fd2d3b59ef7352c803c794c525c69885556ad21aca628a2e5ba7a055c2e260",
+      "category": "buy",
+      "region": "ch",
+      "currency": "CHF",
+      "source": "RealAdvisor Bottighofen",
+      "title": "ARCHITEKTONISCHE MEISTERWOHNUNG MIT BODENSEEBLICK",
+      "propertyType": "Wohnung",
+      "address": "Wohnung kaufen - 8598 Bottighofen",
+      "locationLabel": "Bottighofen",
+      "priceChf": 2090000.0,
+      "priceLabel": "CHF 2'090'000",
+      "areaSqm": 259.0,
+      "rooms": 5.5,
+      "url": "https://realadvisor.ch/de/kaufen/wohnung/8598-bottighofen-JDXL-E5XR",
+      "lat": 47.6394,
+      "lon": 9.2086,
+      "distanceKm": 2.23,
+      "geoPrecision": "locality",
+      "qualityNote": "Preis auf Anfrage im Quelltext",
+      "pricePerSqm": 8069,
+      "firstSeen": "2026-11-27T21:39:53.660829+00:00",
+      "priceValuation": "mittel"
+    },
+    {
+      "id": "cc8bfe297f69d819999f6ff66e3ded760a3e9aacd763020280c7ef9178b67f1b",
       "category": "buy",
       "region": "ch",
       "currency": "CHF",
@@ -299,8 +323,8 @@
       "propertyType": "Wohnung",
       "address": "Wohnung kaufen - 8598 Bottighofen Preis auf",
       "locationLabel": "Bottighofen",
-      "priceChf": 2090000.0,
-      "priceLabel": "CHF 2'090'000",
+      "priceChf": null,
+      "priceLabel": "Auf Anfrage",
       "areaSqm": 259.0,
       "rooms": 5.5,
       "url": "https://realadvisor.ch/de/kaufen/wohnung/8598-bottighofen-DNXB-9E5J",
@@ -308,10 +332,10 @@
       "lon": 9.2086,
       "distanceKm": 2.23,
       "geoPrecision": "locality",
-      "qualityNote": "Preis auf Anfrage im Quelltext",
-      "pricePerSqm": 8069,
-      "firstSeen": "2026-12-05T20:52:39.659879+00:00",
-      "priceValuation": "mittel"
+      "qualityNote": "Preis auf Anfrage oder nicht sauber extrahiert",
+      "pricePerSqm": null,
+      "firstSeen": "2026-12-28T07:04:05.553115+00:00",
+      "priceValuation": null
     },
     {
       "id": "c734b036a6c22bbd6dcca35c4ce1138bcffc9d02b5e0364b935cd4de16493d46",
@@ -362,7 +386,7 @@
       "priceValuation": "guenstig"
     },
     {
-      "id": "09718da300f7df05e3eda98c0b18713bcc4d7f0b97a102c57ac3f2645d7cb78e",
+      "id": "94b74b57ee405d7e003919b1ab7084511084830424891670d14d1c7492ebe71d",
       "category": "buy",
       "region": "ch",
       "currency": "CHF",
@@ -382,7 +406,7 @@
       "geoPrecision": "listing-geo",
       "qualityNote": "Preis auf Anfrage oder nicht sauber extrahiert",
       "pricePerSqm": null,
-      "firstSeen": "2026-12-11T15:32:36.206965+00:00",
+      "firstSeen": "2026-12-28T07:04:05.553115+00:00",
       "priceValuation": null
     },
     {
