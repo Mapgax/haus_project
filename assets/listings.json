@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-28T22:54:19.793756+00:00",
+  "generatedAt": "2026-12-29T07:35:31.278457+00:00",
   "source": "supabase",
   "references": {
     "ch": {
@@ -74,12 +74,12 @@
       "priceValuation": "mittel"
     },
     {
-      "id": "e7a3304cd97fe93dbc8b42ba28de22d8ebf88d5c482d21eb75dd2cdb86b3e500",
+      "id": "9bcda64e51d0a7c7069ecbe6515bda66f3af052c1022a567dceea978b293bb9b",
       "category": "buy",
       "region": "ch",
       "currency": "CHF",
       "source": "RealAdvisor",
-      "title": "Entdecken Sie Ihren Inselschatz auf der Reichenau DE",
+      "title": "Entdecken Sie Ihren Inselschatz auf der Reichenau DE!",
       "propertyType": "Haus",
       "address": "Einfamilienhaus kaufen - 8280 Kreuzlingen",
       "locationLabel": "Kreuzlingen",
@@ -87,14 +87,14 @@
       "priceLabel": "CHF 1'850'000",
       "areaSqm": 200.0,
       "rooms": 10.0,
-      "url": "https://realadvisor.ch/de/kaufen/haus/8280-kreuzlingen-GDB7-4QXM",
+      "url": "https://realadvisor.ch/de/kaufen/haus/8280-kreuzlingen-LDX9-77AZ",
       "lat": 47.6458,
       "lon": 9.1804,
       "distanceKm": 0.0,
       "geoPrecision": "locality",
       "qualityNote": "Preis auf Anfrage im Quelltext",
       "pricePerSqm": 9250,
-      "firstSeen": "2026-12-27T13:45:23.859517+00:00",
+      "firstSeen": "2026-12-25T19:00:15.320627+00:00",
       "priceValuation": "teuer"
     },
     {
@@ -242,30 +242,6 @@
       "priceValuation": "mittel"
     },
     {
-      "id": "80ea44501fc9d3cf5ae0964debe66fc2dad2974cf66743d8e39037509aca7079",
-      "category": "buy",
-      "region": "ch",
-      "currency": "CHF",
-      "source": "RealAdvisor Bottighofen",
-      "title": "Anwesen mit Charakter und Raum für Ihre Visionen",
-      "propertyType": "Haus",
-      "address": "Einfamilienhaus kaufen - 8598 Bottighofen Preis auf",
-      "locationLabel": "Bottighofen",
-      "priceChf": 1890000.0,
-      "priceLabel": "CHF 1'890'000",
-      "areaSqm": 260.0,
-      "rooms": 6.5,
-      "url": "https://realadvisor.ch/de/kaufen/haus/8598-bottighofen-XZQ9-EN2X",
-      "lat": 47.6394,
-      "lon": 9.2086,
-      "distanceKm": 2.23,
-      "geoPrecision": "locality",
-      "qualityNote": "Preis auf Anfrage im Quelltext",
-      "pricePerSqm": 7269,
-      "firstSeen": "2026-12-27T13:45:23.859517+00:00",
-      "priceValuation": "guenstig"
-    },
-    {
       "id": "82a65619f0d99dcec87fef49052ce508320b9e2af4c83be469477365b8a17509",
       "category": "buy",
       "region": "ch",
@@ -288,6 +264,30 @@
       "pricePerSqm": 9692,
       "firstSeen": "2026-11-28T08:08:49.906431+00:00",
       "priceValuation": "teuer"
+    },
+    {
+      "id": "80ea44501fc9d3cf5ae0964debe66fc2dad2974cf66743d8e39037509aca7079",
+      "category": "buy",
+      "region": "ch",
+      "currency": "CHF",
+      "source": "RealAdvisor Bottighofen",
+      "title": "Anwesen mit Charakter und Raum für Ihre Visionen",
+      "propertyType": "Haus",
+      "address": "Einfamilienhaus kaufen - 8598 Bottighofen Preis auf",
+      "locationLabel": "Bottighofen",
+      "priceChf": 1890000.0,
+      "priceLabel": "CHF 1'890'000",
+      "areaSqm": 260.0,
+      "rooms": 6.5,
+      "url": "https://realadvisor.ch/de/kaufen/haus/8598-bottighofen-XZQ9-EN2X",
+      "lat": 47.6394,
+      "lon": 9.2086,
+      "distanceKm": 2.23,
+      "geoPrecision": "locality",
+      "qualityNote": "Preis auf Anfrage im Quelltext",
+      "pricePerSqm": 7269,
+      "firstSeen": "2026-12-27T13:45:23.859517+00:00",
+      "priceValuation": "guenstig"
     },
     {
       "id": "97fd2d3b59ef7352c803c794c525c69885556ad21aca628a2e5ba7a055c2e260",
