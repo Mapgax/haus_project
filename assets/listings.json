@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-29T07:35:31.278457+00:00",
+  "generatedAt": "2026-12-29T20:18:11.866722+00:00",
   "source": "supabase",
   "references": {
     "ch": {
@@ -242,30 +242,6 @@
       "priceValuation": "mittel"
     },
     {
-      "id": "82a65619f0d99dcec87fef49052ce508320b9e2af4c83be469477365b8a17509",
-      "category": "buy",
-      "region": "ch",
-      "currency": "CHF",
-      "source": "RealAdvisor Bottighofen",
-      "title": "Viel Raum für Familienleben in begehrter Wohnlage nahe dem See.",
-      "propertyType": "Haus",
-      "address": "Einfamilienhaus kaufen - 8598 Bottighofen",
-      "locationLabel": "Bottighofen",
-      "priceChf": 1890000.0,
-      "priceLabel": "CHF 1'890'000",
-      "areaSqm": 195.0,
-      "rooms": 6.5,
-      "url": "https://realadvisor.ch/de/kaufen/haus/8598-bottighofen-YBG4-PNLM",
-      "lat": 47.6394,
-      "lon": 9.2086,
-      "distanceKm": 2.23,
-      "geoPrecision": "locality",
-      "qualityNote": "Preis auf Anfrage im Quelltext",
-      "pricePerSqm": 9692,
-      "firstSeen": "2026-11-28T08:08:49.906431+00:00",
-      "priceValuation": "teuer"
-    },
-    {
       "id": "80ea44501fc9d3cf5ae0964debe66fc2dad2974cf66743d8e39037509aca7079",
       "category": "buy",
       "region": "ch",
@@ -288,6 +264,30 @@
       "pricePerSqm": 7269,
       "firstSeen": "2026-12-27T13:45:23.859517+00:00",
       "priceValuation": "guenstig"
+    },
+    {
+      "id": "82a65619f0d99dcec87fef49052ce508320b9e2af4c83be469477365b8a17509",
+      "category": "buy",
+      "region": "ch",
+      "currency": "CHF",
+      "source": "RealAdvisor Bottighofen",
+      "title": "Viel Raum für Familienleben in begehrter Wohnlage nahe dem See.",
+      "propertyType": "Haus",
+      "address": "Einfamilienhaus kaufen - 8598 Bottighofen",
+      "locationLabel": "Bottighofen",
+      "priceChf": 1890000.0,
+      "priceLabel": "CHF 1'890'000",
+      "areaSqm": 195.0,
+      "rooms": 6.5,
+      "url": "https://realadvisor.ch/de/kaufen/haus/8598-bottighofen-YBG4-PNLM",
+      "lat": 47.6394,
+      "lon": 9.2086,
+      "distanceKm": 2.23,
+      "geoPrecision": "locality",
+      "qualityNote": "Preis auf Anfrage im Quelltext",
+      "pricePerSqm": 9692,
+      "firstSeen": "2026-11-28T08:08:49.906431+00:00",
+      "priceValuation": "teuer"
     },
     {
       "id": "97fd2d3b59ef7352c803c794c525c69885556ad21aca628a2e5ba7a055c2e260",
