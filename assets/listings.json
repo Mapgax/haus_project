@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-30T06:57:17.282531+00:00",
+  "generatedAt": "2026-12-31T06:58:10.366888+00:00",
   "source": "supabase",
   "references": {
     "ch": {
@@ -119,30 +119,6 @@
       "qualityNote": "Preis auf Anfrage oder nicht sauber extrahiert",
       "pricePerSqm": null,
       "firstSeen": "2026-07-05T13:26:52.945951+00:00",
-      "priceValuation": null
-    },
-    {
-      "id": "d1e667c97377030f5165ec1550da162d081a4deb14241f36d71a774065ba5013",
-      "category": "buy",
-      "region": "ch",
-      "currency": "CHF",
-      "source": "RealAdvisor",
-      "title": "Luxus-Villen im Angebot",
-      "propertyType": "Haus",
-      "address": "Villa kaufen - 8280 Kreuzlingen Preis auf",
-      "locationLabel": "Kreuzlingen",
-      "priceChf": null,
-      "priceLabel": "Auf Anfrage",
-      "areaSqm": 200.0,
-      "rooms": 10.0,
-      "url": "https://realadvisor.ch/de/kaufen/haus/8280-kreuzlingen-YJDA-RGX4",
-      "lat": 47.6458,
-      "lon": 9.1804,
-      "distanceKm": 0.0,
-      "geoPrecision": "locality",
-      "qualityNote": "Preis auf Anfrage oder nicht sauber extrahiert",
-      "pricePerSqm": null,
-      "firstSeen": "2026-12-28T07:04:05.553115+00:00",
       "priceValuation": null
     },
     {
@@ -266,31 +242,7 @@
       "priceValuation": "guenstig"
     },
     {
-      "id": "97fd2d3b59ef7352c803c794c525c69885556ad21aca628a2e5ba7a055c2e260",
-      "category": "buy",
-      "region": "ch",
-      "currency": "CHF",
-      "source": "RealAdvisor Bottighofen",
-      "title": "ARCHITEKTONISCHE MEISTERWOHNUNG MIT BODENSEEBLICK",
-      "propertyType": "Wohnung",
-      "address": "Wohnung kaufen - 8598 Bottighofen",
-      "locationLabel": "Bottighofen",
-      "priceChf": 2090000.0,
-      "priceLabel": "CHF 2'090'000",
-      "areaSqm": 259.0,
-      "rooms": 5.5,
-      "url": "https://realadvisor.ch/de/kaufen/wohnung/8598-bottighofen-JDXL-E5XR",
-      "lat": 47.6394,
-      "lon": 9.2086,
-      "distanceKm": 2.23,
-      "geoPrecision": "locality",
-      "qualityNote": "Preis auf Anfrage im Quelltext",
-      "pricePerSqm": 8069,
-      "firstSeen": "2026-11-27T21:39:53.660829+00:00",
-      "priceValuation": "mittel"
-    },
-    {
-      "id": "cc8bfe297f69d819999f6ff66e3ded760a3e9aacd763020280c7ef9178b67f1b",
+      "id": "039f2aef5bd12bef28801e29ba24dc137636a92e052ae1b3881aa774007f1e37",
       "category": "buy",
       "region": "ch",
       "currency": "CHF",
@@ -299,8 +251,8 @@
       "propertyType": "Wohnung",
       "address": "Wohnung kaufen - 8598 Bottighofen Preis auf",
       "locationLabel": "Bottighofen",
-      "priceChf": null,
-      "priceLabel": "Auf Anfrage",
+      "priceChf": 2090000.0,
+      "priceLabel": "CHF 2'090'000",
       "areaSqm": 259.0,
       "rooms": 5.5,
       "url": "https://realadvisor.ch/de/kaufen/wohnung/8598-bottighofen-DNXB-9E5J",
@@ -308,10 +260,10 @@
       "lon": 9.2086,
       "distanceKm": 2.23,
       "geoPrecision": "locality",
-      "qualityNote": "Preis auf Anfrage oder nicht sauber extrahiert",
-      "pricePerSqm": null,
-      "firstSeen": "2026-12-28T07:04:05.553115+00:00",
-      "priceValuation": null
+      "qualityNote": "Preis auf Anfrage im Quelltext",
+      "pricePerSqm": 8069,
+      "firstSeen": "2026-12-05T20:52:39.659879+00:00",
+      "priceValuation": "mittel"
     },
     {
       "id": "c734b036a6c22bbd6dcca35c4ce1138bcffc9d02b5e0364b935cd4de16493d46",
@@ -362,7 +314,7 @@
       "priceValuation": "guenstig"
     },
     {
-      "id": "94b74b57ee405d7e003919b1ab7084511084830424891670d14d1c7492ebe71d",
+      "id": "f75eb6b1e4d0f3e7771d72b0d5899f9cd6fce48e8837c8a995fed9ad2044638e",
       "category": "buy",
       "region": "ch",
       "currency": "CHF",
@@ -382,7 +334,7 @@
       "geoPrecision": "listing-geo",
       "qualityNote": "Preis auf Anfrage oder nicht sauber extrahiert",
       "pricePerSqm": null,
-      "firstSeen": "2026-12-28T07:04:05.553115+00:00",
+      "firstSeen": "2026-12-31T06:57:38.901511+00:00",
       "priceValuation": null
     },
     {
