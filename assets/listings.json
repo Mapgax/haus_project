@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2027-01-01T20:10:04.346376+00:00",
+  "generatedAt": "2027-01-02T06:52:42.335392+00:00",
   "source": "supabase",
   "references": {
     "ch": {
@@ -74,27 +74,27 @@
       "priceValuation": "mittel"
     },
     {
-      "id": "feaed55346e2cb6ffc09b8d9ed064b427824134f0403bda7e88de98226fc4f81",
+      "id": "9bcda64e51d0a7c7069ecbe6515bda66f3af052c1022a567dceea978b293bb9b",
       "category": "buy",
       "region": "ch",
       "currency": "CHF",
       "source": "RealAdvisor",
-      "title": "Luxus-Villen im Angebot",
+      "title": "Entdecken Sie Ihren Inselschatz auf der Reichenau DE!",
       "propertyType": "Haus",
-      "address": "Villa kaufen - 8280 Kreuzlingen Preis auf",
+      "address": "Einfamilienhaus kaufen - 8280 Kreuzlingen",
       "locationLabel": "Kreuzlingen",
       "priceChf": 1850000.0,
       "priceLabel": "CHF 1'850'000",
       "areaSqm": 200.0,
       "rooms": 10.0,
-      "url": "https://realadvisor.ch/de/kaufen/haus/8280-kreuzlingen-YJDA-RGX4",
+      "url": "https://realadvisor.ch/de/kaufen/haus/8280-kreuzlingen-LDX9-77AZ",
       "lat": 47.6458,
       "lon": 9.1804,
       "distanceKm": 0.0,
       "geoPrecision": "locality",
       "qualityNote": "Preis auf Anfrage im Quelltext",
       "pricePerSqm": 9250,
-      "firstSeen": "2026-12-24T19:04:29.419642+00:00",
+      "firstSeen": "2026-12-25T19:00:15.320627+00:00",
       "priceValuation": "teuer"
     },
     {
